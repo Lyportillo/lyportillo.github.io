@@ -94,6 +94,14 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
 html.allin .rv,html.allin .story>div,html.allin .facts>div,html.allin .parts>div,html.allin .r3>div,html.allin .flow>div,html.allin .l3>p,html.allin .sk2>div,html.allin .aw li,html.allin .tl li{opacity:1!important;transform:none!important}
 html.allin .grid figure.rv{clip-path:none!important}
 html.allin .wd>i{opacity:1!important;transform:none!important}
+html.lite .rail{animation:none!important;width:auto}
+html.lite .rails{transform:none;margin:0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+html.lite .rail.b{display:none}
+html.lite .tag img{animation:none!important;clip-path:none!important}
+html.lite .tag,html.lite .tag::after{filter:none!important;animation:none!important}
+html.lite .tag::after{display:none}
+html.lite *{filter:none!important}
+html.lite .tilt{transform:none!important}
 /* LITE: phones/tablets get a light, stable version */
 html.lite .hero::before,html.lite .hero::after,html.lite .awards::before,html.lite .awards::after,html.lite .idx::before,html.lite #gordita::before,html.lite #helios::after,html.lite #helios .heroimg::after,html.lite #harakina::before,html.lite #harakina::after,html.lite #harakina .wrap::before,html.lite #ambre::before,html.lite #armadura::before,html.lite #coral::before,html.lite #coral::after,html.lite .about::before,html.lite .about::after,html.lite .res::before,html.lite .contact .cmq,html.lite #helios::before{display:none!important;animation:none!important}
 html.lite #bub,html.lite #net,html.lite .reef,html.lite #cur{display:none!important}
@@ -944,7 +952,7 @@ nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nv.classList
 const imgs=['gp-kitchen','he-night2','co-red','hk-sunset2','am-hero2','gp-trio3','co-promo1','he-open','hk-aerial2','co-office','gp-final1','am-magna','co-promo2','hk-boat','he-mast','ar-studio','co-car','he-scene','co-promo3'];
 const half=(a)=>a.map(n=>'<img src="img/'+n+'.jpg" alt="" loading="lazy">').join('');
 const r1=document.getElementById('r1'),r2=document.getElementById('r2');
-const a1=imgs.slice(0,8),a2=imgs.slice(7);r1.innerHTML=half(a1)+half(a1);r2.innerHTML=half(a2)+half(a2);
+const a1=imgs.slice(0,8),a2=imgs.slice(7);if(document.documentElement.classList.contains('lite')){r1.innerHTML=half(a1)}else{r1.innerHTML=half(a1)+half(a1);r2.innerHTML=half(a2)+half(a2);}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);const c=e.target.querySelector('[data-count]');if(c)count(c)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),5000);
