@@ -550,10 +550,10 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
       <figure><img src="img/he-sk-color.jpg" alt="Escenarios de uso a color" loading="lazy"><figcaption class="es">Escenarios de uso en obra</figcaption><figcaption class="en">Use scenarios on site</figcaption></figure>
     </div>
     <div class="grid">
-      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-cart.jpg" alt="Carrito cerrado"><figcaption><span class="es">Cerrado</span><span class="en">Closed</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-mast.jpg" alt="Mástil extendido"><figcaption><span class="es">Mástil arriba</span><span class="en">Mast up</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-open.jpg" alt="Paneles abiertos"><figcaption><span class="es">Paneles abiertos</span><span class="en">Panels open</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-top.jpg" alt="Vista superior con controles"><figcaption><span class="es">Controles y baterías</span><span class="en">Controls and batteries</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-cart.jpg" style="object-fit:contain" alt="Carrito cerrado"><figcaption><span class="es">Cerrado</span><span class="en">Closed</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-mast.jpg" style="object-fit:contain" alt="Mástil extendido"><figcaption><span class="es">Mástil arriba</span><span class="en">Mast up</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-open.jpg" style="object-fit:contain" alt="Paneles abiertos"><figcaption><span class="es">Paneles abiertos</span><span class="en">Panels open</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-top.jpg" style="object-fit:contain" alt="Vista superior con controles"><figcaption><span class="es">Controles y baterías</span><span class="en">Controls and batteries</span></figcaption></figure>
     </div>
     <figure class="wideimg rv"><img loading="lazy" decoding="async" src="img/he-scene.jpg" alt="Torre Helios iluminando a dos trabajadores que revisan planos en obra"><figcaption class="es">Una sola batería, toda la noche de trabajo: el escenario para el que se diseñó Helios.</figcaption><figcaption class="en">One battery, a full night shift: the scenario Helios was designed for.</figcaption></figure>
     <div class="media rv">
@@ -581,7 +581,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
 <!-- CORAL -->
 <style>
 #coral{background:#1b2440;color:#f7ece7}
-#bub{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+#bub{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+#coral>.wrap{position:relative;z-index:2}
 #coral::after{content:"";position:absolute;inset:0;background:repeating-radial-gradient(circle at 30% -10%,rgba(236,122,110,.05) 0 40px,transparent 40px 90px);animation:caus 12s ease-in-out infinite alternate;pointer-events:none}
 @keyframes caus{to{background-position:60px 40px;transform:scale(1.05)}}
 .reef{position:absolute;right:-2vw;bottom:-10px;width:min(46vw,560px);opacity:.22;z-index:0;pointer-events:none}
@@ -644,7 +645,7 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
       <div class="imgs rv"><img loading="lazy" decoding="async" src="img/co-ind1.jpg" alt="Compartimentos modulares abiertos"><img loading="lazy" decoding="async" src="img/co-ind3.jpg" alt="Vista explosionada de compartimentos"><img loading="lazy" decoding="async" src="img/co-ind4.jpg" alt="Variantes de material"><img loading="lazy" decoding="async" src="img/co-ind2.jpg" alt="Compartimento individual"></div>
     </div>
     <div class="grid">
-      <figure class="rv soft" style="grid-column:span 5;height:560px;background:#1b2440"><img loading="lazy" decoding="async" src="img/co-explode1.jpg" style="object-fit:contain" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 5;height:auto;aspect-ratio:820/930;align-self:start;background:#1b2440"><img loading="lazy" decoding="async" src="img/co-explode1.jpg" style="object-fit:cover;object-position:center top" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 7;height:560px"><img loading="lazy" decoding="async" src="img/co-box.jpg" alt="CORAL azul saliendo de su empaque"><figcaption><span class="es">Prototipo y empaque</span><span class="en">Prototype and packaging</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-office.jpg" alt="Uso en la oficina"><figcaption><span class="es">En la oficina</span><span class="en">At the office</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-vial.jpg" alt="Vial de insulina en su soporte"><figcaption><span class="es">Insulina protegida</span><span class="en">Protected insulin</span></figcaption></figure>
@@ -982,7 +983,7 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
 </style>
 <section class="band about" id="sobre">
   <div class="wrap ab">
-    <div class="phwrap rv"><div class="photo" style="background:#1e0b4b;display:grid;place-items:center"><img loading="lazy" decoding="async" src="img/ly-purple.png" alt="LY, logo de Yael Portillo" style="object-fit:contain;width:78%;height:78%;filter:brightness(1.6)"></div></div>
+    <div class="phwrap rv"><div class="photo"><img loading="lazy" decoding="async" src="img/me4.jpg" alt="Retrato de Yael en tonos morados"></div><img loading="lazy" decoding="async" class="phtag" src="img/ly-purple.png" alt=""></div>
     <div class="rv">
       <h2 class="t"><span class="es">Sobre mí</span><span class="en">About</span></h2>
       <p class="big es">De niño pasaba las tardes en el taller de mi abuelo desarmando aparatos solo para ver cómo funcionaban. Hoy sigo haciendo lo mismo, pero al revés: entiendo las piezas para crear nuevas.</p>
