@@ -156,6 +156,22 @@ html.lite .hero{background:radial-gradient(ellipse 90% 50% at 50% 20%,rgba(124,5
 figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
 .facts,.vid,.cards a,.cards .ic,figure,.ba,.heroimg,.photo,.v3d,.gal figure{border-radius:3px!important}
 </style>
+<style>
+.case{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:clamp(22px,3vw,34px)}
+.casebtn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border:2px solid currentColor;font-weight:800;font-size:16px;text-decoration:none;color:inherit;border-radius:3px;transition:background .2s,color .2s,transform .2s}
+.casebtn i{font-style:normal;transition:transform .25s}
+.casebtn:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 currentColor}.casebtn:hover i{transform:translateX(5px)}
+.casebtn:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.casehint{font-size:14px;opacity:.75}
+.caseback{position:sticky;top:58px;z-index:40;background:rgba(20,20,22,.94);border-bottom:1px solid #2a2a2e;padding:10px max(5vw,18px);display:flex;justify-content:space-between;gap:12px;font-size:14px;font-weight:700}
+.caseback a{color:#fff;text-decoration:none}.caseback a:hover{color:#a78bfa}
+.casenext{background:#0c0c0e;padding:clamp(40px,6vw,80px) max(5vw,18px);border-top:1px solid #222}
+.casenext .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.casenext small{display:block;color:#8b8b93;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin-bottom:6px}
+.casenext a.nx{font:400 clamp(34px,5vw,64px)/1 'Anton',Impact,sans-serif;text-transform:uppercase;color:#fff;text-decoration:none;transition:color .2s}
+.casenext a.nx:hover{color:#a78bfa}
+.casenext a.all{color:#c4b5fd;font-weight:700}
+</style>
 </head>
 <body>
 
@@ -475,44 +491,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
     <p class="tldr-t rv"><span class="es">En 20 segundos</span><span class="en">In 20 seconds</span></p>
     <div class="tldr rv"><div><b><span class="es">El reto</span><span class="en">The challenge</span></b><p class="es">Mejorar un platillo de fiestas patrias: hacer gorditas quema, sale disparejo y cortarlas es inseguro.</p><p class="en">Improve a dish for Mexico's Independence Day: making gorditas burns your fingers, the results are uneven and cutting them is risky.</p></div><div><b><span class="es">La solución</span><span class="en">The solution</span></b><p class="es">Un molde de PP con talco que forma, aísla del calor y guía el corte en un solo paso.</p><p class="en">A talc-filled PP mold that shapes, insulates and guides the cut, all in one step.</p></div><div><b><span class="es">Rol</span><span class="en">Role</span></b><p class="es">Líder de proyecto: idea, bocetos, modelo 3D completo, pruebas en cocina y pitch ante Betterware.</p><p class="en">Project lead: concept, sketches, full CAD model, kitchen testing and the pitch to Betterware.</p></div><div><b><span class="es">El resultado</span><span class="en">The result</span></b><p class="es">Diseñador Destacado y en producción: se vende en $74.90 MXN. 37.5 g y 28,011 piezas por tonelada.</p><p class="en">Outstanding Designer award, now in production and retailing at MX$74.90. 37.5 g of resin per unit; 28,011 units per ton.</p></div></div>
     <p class="tools rv"><b><span class="es">Herramientas</span><span class="en">Tools</span></b> <span class="es">Fusion 360 · Twinmotion · Bambu Studio (impresión 3D)</span><span class="en">Fusion 360 · Twinmotion · Bambu Studio (3D printing)</span></p>
-    <div class="gv rv" data-src="https://drive.google.com/file/d/1yZyqKj-Vogf_VyNitdA700jT4CeJjwRY/preview"><button type="button"><img loading="lazy" decoding="async" src="img/gp-trio3.webp" alt=""><span class="pl" aria-hidden="true">▶</span><span class="lb"><span class="es">Ver video del proyecto</span><span class="en">Watch the project video</span></span></button></div>
-    <details class="more"><summary><span class="es">Ver el proceso completo</span><span class="en">See the full process</span></summary><div class="story">
-      <div class="rv"><h3><span class="es">Una tradición con tres problemas</span><span class="en">A tradition with three problems</span></h3><p class="es">Hacer gorditas es un ritual de las fiestas patrias, pero también un proceso lleno de fricción: la masa recién cocida quema los dedos, cada pieza sale de distinto tamaño y abrirla con cuchillo es lento e inseguro. Betterware nos retó a mejorar la preparación de un platillo de las fiestas patrias, y elegimos uno que todos conocen y nadie había rediseñado.</p><p class="en">Gorditas are a staple of Mexico's Independence Day celebrations, but making them is full of friction: fresh dough burns your fingers, no two come out the same size, and slicing them open with a knife is slow and risky. Betterware challenged us to improve a holiday dish, so we picked one everyone knows and no one had redesigned.</p></div>
-      <div class="rv"><h3><span class="es">Diseñar para la mano, no para la foto</span><span class="en">Designed for the hand, not the photo</span></h3><p class="es">Probamos el proceso en una cocina real. No hacía falta un aparato complejo, sino una herramienta simple que acompañe a la mano en los tres momentos críticos: formar, cocinar y cortar.</p><p class="en">We tested the process in a real kitchen. The answer wasn't a complex gadget but a simple tool that helps the hand at three key moments: shaping, cooking and cutting.</p></div>
-      <div class="rv"><h3><span class="es">La solución</span><span class="en">The solution</span></h3><p class="es">Un molde circular de polipropileno con talco grado alimenticio, resistente al calor y pensado para inyección de bajo costo. Da forma uniforme, permite manipular la gordita caliente sin quemarse y su ranura guía un corte limpio para rellenar.</p><p class="en">A round mold in food-grade, talc-filled polypropylene: heat resistant and designed for low-cost injection molding. It shapes every gordita evenly, lets you handle it hot without getting burned, and its slot guides a clean cut for the filling.</p></div>
-    </div></details>
-    <div class="steps rv" aria-label="Proceso">
-      <figure><img src="img/gp-p-ideas.webp" alt="Moldes con mango y base." loading="lazy"><figcaption><b class="es">1 · Primeras ideas</b><b class="en">1 · First ideas</b><span class="es">Moldes con mango y base.</span><span class="en">Molds with handle and base.</span></figcaption></figure>
-      <figure><img src="img/gp-p-sketch.webp" alt="El anillo con mango." loading="lazy"><figcaption><b class="es">2 · Boceto inicial</b><b class="en">2 · First sketch</b><span class="es">El anillo con mango.</span><span class="en">The ring with a handle.</span></figcaption></figure>
-      <figure><img src="img/gp-p-render1.webp" alt="Del boceto al 3D." loading="lazy"><figcaption><b class="es">3 · Primer render</b><b class="en">3 · First render</b><span class="es">Del boceto al 3D.</span><span class="en">From sketch to 3D.</span></figcaption></figure>
-      <figure><img src="img/gp-p-proto1.webp" alt="Impreso en 3D." loading="lazy"><figcaption><b class="es">4 · Primer prototipo</b><b class="en">4 · First prototype</b><span class="es">Impreso en 3D.</span><span class="en">3D printed.</span></figcaption></figure>
-      <figure><img src="img/gp-p-test1.webp" alt="Dónde falla el agarre." loading="lazy"><figcaption><b class="es">5 · Pruebas con masa</b><b class="en">5 · Dough tests</b><span class="es">Dónde falla el agarre.</span><span class="en">Where the grip falls short.</span></figcaption></figure>
-      <figure class="wide"><img src="img/gp-p-sk2.webp" alt="Curva para agarre, ranura para cuchillo." loading="lazy"><figcaption><b class="es">6 · Rediseño</b><b class="en">6 · Redesign</b><span class="es">Curva para agarre, ranura para cuchillo.</span><span class="en">Grip curve, knife slot.</span></figcaption></figure>
-      <figure><img src="img/gp-p-render2.webp" alt="Sin mango, más simple." loading="lazy"><figcaption><b class="es">7 · Render final</b><b class="en">7 · Final render</b><span class="es">Sin mango, más simple.</span><span class="en">No handle, simpler.</span></figcaption></figure>
-      <figure><img src="img/gp-p-proto2.webp" alt="Listo para cocinar." loading="lazy"><figcaption><b class="es">8 · Prototipo final</b><b class="en">8 · Final prototype</b><span class="es">Listo para cocinar.</span><span class="en">Ready to cook.</span></figcaption></figure>
-      <figure><img src="img/gp-p-test2.webp" alt="Gorditas reales en comal." loading="lazy"><figcaption><b class="es">9 · Prueba en cocina</b><b class="en">9 · Kitchen test</b><span class="es">Gorditas reales en comal.</span><span class="en">Real gorditas on the griddle.</span></figcaption></figure>
-    </div>
-    <div class="lesson rv"><h3><span class="es">Lo que cambió entre el primer y el último prototipo</span><span class="en">What changed from the first prototype to the last</span></h3><div class="l3"><p class="es"><b>Adiós al mango.</b> En las pruebas, el mango estorbaba al voltear la gordita en el comal. Quitarlo hizo la pieza más compacta, más barata de inyectar y más fácil de guardar.</p><p class="en"><b>No more handle.</b> In testing, the handle got in the way when flipping the gordita on the griddle. Removing it made the part more compact, cheaper to mold and easier to store.</p><p class="es"><b>Un borde que sostiene.</b> El primer anillo era plano y la masa se escapaba. El borde curvo da agarre a los dedos y aísla del calor.</p><p class="en"><b>A rim that holds.</b> The first ring was flat and the dough slipped out. The curved rim gives your fingers grip and shields them from the heat.</p><p class="es"><b>Una ranura para el cuchillo.</b> Abrir la gordita era el paso más peligroso. La ranura guía el corte siempre a la misma profundidad.</p><p class="en"><b>A slot for the knife.</b> Opening the gordita was the riskiest step. The slot guides the cut to the same depth every time.</p></div></div>
-    <div class="ba rv" id="ba">
-      <img loading="lazy" decoding="async" src="img/gp-ba1.webp" alt="Primer prototipo ámbar">
-      <img loading="lazy" decoding="async" class="top" src="img/gp-ba2.webp" alt="Prototipo final verde con ranura">
-      <div class="bar"></div><div class="knob" aria-hidden="true">⇆</div>
-      <span class="lab" style="left:14px"><span class="es">Primer prototipo</span><span class="en">First prototype</span></span>
-      <span class="lab" style="right:14px"><span class="es">Prototipo final</span><span class="en">Final prototype</span></span>
-      <input type="range" min="0" max="100" value="50" aria-label="Comparar prototipos">
-    </div>
-    <div class="grid">
-      <figure class="rv" style="grid-column:span 7;height:440px;background:#eef6e3"><img loading="lazy" decoding="async" src="img/gp-studio.webp" alt="Render de estudio del molde Gordita Press"><figcaption><span class="es">Render final</span><span class="en">Final render</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 5;height:440px"><img loading="lazy" decoding="async" src="img/gp-r4.webp" alt="Molde visto de frente"><figcaption><span class="es">Ranura de corte</span><span class="en">Cutting slot</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 12;height:380px"><img loading="lazy" decoding="async" src="img/gp-trio3.webp" alt="Tres moldes alineados"></figure>
-    </div>
-    <div class="facts rv">
-      <div><h4 class="es">Rol y responsabilidades</h4><h4 class="en">Role and responsibilities</h4><p class="es">Líder del proyecto. Responsable de la propuesta inicial, el bocetaje, el modelado 3D completo del molde, dos renders, la coordinación de pruebas en cocina y la presentación ante el jurado de Betterware.</p><p class="en">Project lead. Responsible for the initial concept, sketching, the full CAD model of the mold, two renders, coordinating kitchen tests and the pitch to the Betterware jury.</p></div>
-      <div><h4 class="es">Áreas</h4><h4 class="en">Areas</h4><ul><li class="es">Ideación</li><li class="en">Ideation</li><li class="es">Bocetos</li><li class="en">Sketching</li><li class="es">Modelado 3D</li><li class="en">3D modeling</li><li>Pitch</li></ul></div>
-      <div><h4 class="es">Resultado</h4><h4 class="en">Outcome</h4><p class="es">Diseñador Destacado, exhibido en Inventarium 2025 y lanzado como Gordita Press.</p><p class="en">Outstanding Designer, shown at Inventarium 2025 and launched as Gordita Press.</p></div>
-      <div><h4 class="es">En colaboración con</h4><h4 class="en">In collaboration with</h4><p>Arantza Leiva<br>Ángela G. Guerra</p></div>
-    </div>
-  </div>
+<div class="case rv"><a class="casebtn" href="gordita.html"><span><span class="es">Ver caso completo</span><span class="en">See full case study</span></span><i aria-hidden="true">→</i></a><span class="casehint"><span class="es">Proceso, bocetos, prototipos, pruebas en cocina y video</span><span class="en">Process, sketches, prototypes, kitchen tests and video</span></span></div>
+</div>
 </section>
 
 <!-- HELIOS -->
@@ -573,44 +553,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
     <p class="tldr-t rv"><span class="es">En 20 segundos</span><span class="en">In 20 seconds</span></p>
     <div class="tldr rv"><div><b><span class="es">El reto</span><span class="en">The challenge</span></b><p class="es">Un producto de construcción nuevo para Stanley Black & Decker que no repitiera su catálogo.</p><p class="en">A new construction product for Stanley Black & Decker that wouldn't overlap its current catalog.</p></div><div><b><span class="es">La solución</span><span class="en">The solution</span></b><p class="es">Torre de luz con mástil telescópico y 4 paneles LED que funciona con baterías DeWalt.</p><p class="en">A light tower with a telescopic mast and 4 LED panels running on DeWalt batteries.</p></div><div><b><span class="es">Rol</span><span class="en">Role</span></b><p class="es">Co-líder y autor del concepto: investigación, bocetos, renders, video y presentación.</p><p class="en">Co-lead and concept author: research, sketches, renders, video and pitch.</p></div><div><b><span class="es">El resultado</span><span class="en">The result</span></b><p class="es">Propuesta presentada ante la marca, con modelo 3D navegable y video en Twinmotion.</p><p class="en">Pitched to the brand with a navigable 3D model and a Twinmotion video.</p></div></div>
     <p class="tools rv"><b><span class="es">Herramientas</span><span class="en">Tools</span></b> <span class="es">Bocetos a mano · Fusion 360 · Twinmotion (render y video)</span><span class="en">Hand sketching · Fusion 360 · Twinmotion (render and video)</span></p>
-    <details class="more"><summary><span class="es">Ver el proceso completo</span><span class="en">See the full process</span></summary><div class="story">
-      <div class="rv"><h3><span class="es">El reto</span><span class="en">The brief</span></h3><p class="es">Stanley Black &amp; Decker pidió un producto para construcción que ampliara su catálogo sin repetir lo que ya ofrece. Analizamos la marca (su estrategia de portafolio y su ruta de innovación), entrevistamos a trabajadores de obra e hicimos un benchmark contra la competencia.</p><p class="en">Stanley Black &amp; Decker asked for a construction product that would grow its catalog without overlapping it. We studied the brand's portfolio strategy and innovation roadmap, interviewed construction workers and benchmarked the competition.</p></div>
-      <div class="rv"><h3><span class="es">El hallazgo</span><span class="en">The insight</span></h3><p class="es">Las torres de luz de obra dependen de generadores a gasolina: pesadas, ruidosas y caras de mover. Los trabajadores ya cargan algo que la marca domina: baterías DeWalt. ¿Y si la luz funcionara con la batería del taladro?</p><p class="en">Jobsite light towers run on gas generators: heavy, noisy and expensive to move. But workers already carry something the brand owns: DeWalt batteries. What if the light ran on the same battery as the drill?</p></div>
-      <div class="rv"><h3><span class="es">La propuesta</span><span class="en">The concept</span></h3><p class="es">Una estación tipo carrito con mástil telescópico y cuatro paneles LED abatibles. Cambia autonomía por portabilidad, cero emisiones y compatibilidad con herramientas que el usuario ya tiene. Estructura metálica, piezas inyectadas y LEDs a la medida.</p><p class="en">A cart-style unit with a telescopic mast and four folding LED panels. It trades some runtime for portability, zero emissions and compatibility with tools crews already own. Metal frame, injection-molded parts and custom LEDs.</p></div>
-    </div></details>
-    <div class="sk rv" aria-label="Bocetos">
-      <figure><img src="img/he-sk-concepts.webp" alt="Conceptos iniciales en bitácora" loading="lazy"><figcaption class="es">Conceptos iniciales: de herramientas de pulso a la lámpara</figcaption><figcaption class="en">Early concepts: from steadiness tools to the lamp</figcaption></figure>
-      <figure><img src="img/he-sk-mat1.webp" alt="Maduración del carrito y la luz" loading="lazy"><figcaption class="es">Maduración: el carrito, el cable y la luz</figcaption><figcaption class="en">Development: cart, cable and light</figcaption></figure>
-      <figure><img src="img/he-sk-mat2.webp" alt="Mástil y paneles abatibles" loading="lazy"><figcaption class="es">El mástil telescópico y los paneles abatibles</figcaption><figcaption class="en">Telescopic mast and folding panels</figcaption></figure>
-      <figure><img src="img/he-sk-color.webp" alt="Escenarios de uso a color" loading="lazy"><figcaption class="es">Escenarios de uso en obra</figcaption><figcaption class="en">Use scenarios on site</figcaption></figure>
-    </div>
-    <div class="grid">
-      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-cart.webp" style="object-fit:contain" alt="Carrito cerrado"><figcaption><span class="es">Cerrado</span><span class="en">Closed</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-mast.webp" style="object-fit:contain" alt="Mástil extendido"><figcaption><span class="es">Mástil arriba</span><span class="en">Mast up</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-open.webp" style="object-fit:contain" alt="Paneles abiertos"><figcaption><span class="es">Paneles abiertos</span><span class="en">Panels open</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px;background:#dcdcdc"><img loading="lazy" decoding="async" src="img/he-top.webp" style="object-fit:contain" alt="Vista superior con controles"><figcaption><span class="es">Controles y baterías</span><span class="en">Controls and batteries</span></figcaption></figure>
-    </div>
-    <figure class="wideimg rv"><img loading="lazy" decoding="async" src="img/he-scene.webp" alt="Torre Helios iluminando a dos trabajadores que revisan planos en obra"><figcaption class="es">Una sola batería, toda la noche de trabajo: el escenario para el que se diseñó Helios.</figcaption><figcaption class="en">One battery, a full night shift: the scenario Helios was designed for.</figcaption></figure>
-    <div class="media rv">
-      <div class="vid" id="vid" data-yt="D_qbZvlJKpk"><a class="poster" href="https://youtu.be/D_qbZvlJKpk"><img loading="lazy" decoding="async" src="img/he-scene.webp" alt="Ver video del producto"><span class="play" aria-hidden="true"></span></a></div>
-      <div class="m3d">
-        <h3><span class="es">Explora el modelo 3D</span><span class="en">Explore the 3D model</span></h3>
-        <p class="es">Gíralo, ábrelo y recórrelo aquí mismo.</p><p class="en">Rotate it, open it and explore it right here.</p>
-        <div class="tabs3d" role="tablist">
-          <button role="tab" aria-selected="true" data-src="https://a360.co/3XTwak6"><span class="es">Abierto</span><span class="en">Open</span></button>
-          <button role="tab" aria-selected="false" data-src="https://a360.co/3XTw5wO"><span class="es">Cerrado</span><span class="en">Closed</span></button>
-          <button role="tab" aria-selected="false" data-src="https://a360.co/4oCrWIL"><span class="es">Recorrido</span><span class="en">Walkthrough</span></button>
-        </div>
-        <div class="v3d" id="v3d"><a href="https://a360.co/3XTwak6" class="v3dlink"><span class="es">Abrir visor 3D</span><span class="en">Open 3D viewer</span> ↗</a></div>
-      </div>
-    </div>
-    <div class="facts rv">
-      <div><h4 class="es">Rol y responsabilidades</h4><h4 class="en">Role and responsibilities</h4><p class="es">Co-líder y autor del concepto. Responsable de la investigación de marca y de usuario, los bocetos de ideación y desarrollo, los renders y el video en Twinmotion, y la presentación final ante Stanley Black &amp; Decker.</p><p class="en">Co-lead and concept author. Responsible for brand and user research, ideation and development sketches, renders and the Twinmotion video, and the final pitch to Stanley Black &amp; Decker.</p></div>
-      <div><h4 class="es">Áreas</h4><h4 class="en">Areas</h4><ul><li class="es">Investigación</li><li class="en">Research</li><li class="es">Bocetos</li><li class="en">Sketching</li><li>Renders</li><li class="es">Video Twinmotion</li><li class="en">Twinmotion video</li></ul></div>
-      <div><h4 class="es">Herramientas</h4><h4 class="en">Tools</h4><p>Fusion 360 · Twinmotion · Autodesk VR</p></div>
-      <div><h4 class="es">En colaboración con</h4><h4 class="en">In collaboration with</h4><p class="es">Christian Estrada (modelado 3D)</p><p class="en">Christian Estrada (3D modeling)</p></div>
-    </div>
-  </div>
+<div class="case rv"><a class="casebtn" href="helios.html"><span><span class="es">Ver caso completo</span><span class="en">See full case study</span></span><i aria-hidden="true">→</i></a><span class="casehint"><span class="es">Investigación, bocetos, renders, video y modelo 3D navegable</span><span class="en">Research, sketches, renders, video and an interactive 3D model</span></span></div>
+</div>
 </section>
 
 <!-- CORAL -->
@@ -670,43 +614,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
     <p class="tldr-t rv"><span class="es">En 20 segundos</span><span class="en">In 20 seconds</span></p>
     <div class="tldr rv"><div><b><span class="es">El reto</span><span class="en">The challenge</span></b><p class="es">Personas con diabetes cargan insulina en estuches que parecen botiquines de hospital.</p><p class="en">People with diabetes carry insulin in cases that look like hospital kits.</p></div><div><b><span class="es">La solución</span><span class="en">The solution</span></b><p class="es">Contenedor modular con silueta de termo y refrigeración que se ve como un accesorio.</p><p class="en">A modular, cooled container shaped like a thermos that looks like an everyday accessory.</p></div><div><b><span class="es">Rol</span><span class="en">Role</span></b><p class="es">Líder de proyecto: concepto base, dirección final, modelado, branding e impresión de 3 prototipos.</p><p class="en">Project lead: base concept, final direction, modeling, branding and 3 printed prototypes.</p></div><div><b><span class="es">El resultado</span><span class="en">The result</span></b><p class="es">Proyecto Favorito en Inventarium 2026, con marca en tres colores, manual y empaque.</p><p class="en">Favorite Project at Inventarium 2026, with a three-color brand, manual and packaging.</p></div></div>
     <p class="tools rv"><b><span class="es">Herramientas</span><span class="en">Tools</span></b> <span class="es">Fusion 360 · Twinmotion · Bambu Studio · Canva · Gemini (edición de imágenes)</span><span class="en">Fusion 360 · Twinmotion · Bambu Studio · Canva · Gemini (image editing)</span></p>
-    <details class="more"><summary><span class="es">Ver el proceso completo</span><span class="en">See the full process</span></summary><div class="story">
-      <div class="rv"><h3><span class="es">El problema</span><span class="en">The problem</span></h3><p class="es">Las personas con diabetes cargan insulina e insumos todos los días. Los estuches actuales parecen botiquines de hospital: exponen su condición, mezclan viales y jeringas sin orden y obligan a elegir entre lo clínico y lo costoso.</p><p class="en">People with diabetes carry insulin and supplies every day. Today's cases look like hospital kits: they reveal the condition, mix vials and syringes together, and force a choice between clinical and expensive.</p></div>
-      <div class="rv"><h3><span class="es">Lo que encontramos</span><span class="en">What we found</span></h3><p class="es">La investigación etnográfica y la entrevista con un especialista dejaron tres hallazgos: el desorden daña los insumos, el usuario busca discreción y la estética hospitalaria provoca rechazo. La salud ya no se queda en el hospital: va a la oficina, la universidad y los viajes.</p><p class="en">Ethnographic research and an interview with a specialist led to three findings: clutter damages supplies, users want discretion, and a hospital look puts them off. Healthcare no longer stays at the hospital; it goes to the office, to campus and on the road.</p></div>
-      <div class="rv"><h3><span class="es">La solución</span><span class="en">The solution</span></h3><p class="es">Un contenedor médico modular con silueta de termo y refrigeración interna. Conserva la insulina a la temperatura correcta y por fuera se ve como un accesorio cotidiano, no como un dispositivo médico. Interior configurable, sujeción para viales y cierre de un clic.</p><p class="en">A modular medical container shaped like a thermos, with internal cooling. It keeps insulin at the right temperature and reads as an everyday accessory. Configurable interior, vial holders and a one-click seal.</p></div>
-    </div></details>
-    <div class="origin">
-      <div class="rv"><h3><span class="es">El origen: mi propuesta individual</span><span class="en">The origin: my individual proposal</span></h3><p class="es">El equipo partió de cuatro conceptos. El mío fue una estación de organización fija con compartimentos modulares y tapas abatibles, que modelé y validé con usuarios. La validación reveló la clave: la vida del usuario es móvil. Con eso dirigí la síntesis de dos conceptos del equipo, la estética de uno y la funcionalidad del otro, en una sola solución portátil.</p><p class="en">The team started with four concepts. Mine was a fixed organizer with modular compartments and flip-up lids, which I modeled and tested with users. Testing revealed the key insight: users' lives are on the move. From there, I led the merging of two team concepts, the look of one and the function of the other, into a single portable product.</p></div>
-      <div class="imgs rv"><img loading="lazy" decoding="async" src="img/co-ind1.webp" alt="Compartimentos modulares abiertos"><img loading="lazy" decoding="async" src="img/co-ind3.webp" alt="Vista explosionada de compartimentos"><img loading="lazy" decoding="async" src="img/co-ind4.webp" alt="Variantes de material"><img loading="lazy" decoding="async" src="img/co-ind2.webp" alt="Compartimento individual"></div>
-    </div>
-    <div class="grid">
-      <figure class="rv" style="grid-column:span 5;height:auto;aspect-ratio:820/930;align-self:start;background:#1b2440"><img loading="lazy" decoding="async" src="img/co-explode1.webp" style="object-fit:cover;object-position:center top" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 7;height:560px"><img loading="lazy" decoding="async" src="img/co-box.webp" alt="CORAL azul saliendo de su empaque"><figcaption><span class="es">Prototipo y empaque</span><span class="en">Prototype and packaging</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-office.webp" alt="Uso en la oficina"><figcaption><span class="es">En la oficina</span><span class="en">At the office</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-vial.webp" alt="Vial de insulina en su soporte"><figcaption><span class="es">Insulina protegida</span><span class="en">Protected insulin</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-kit.webp" alt="Insumos organizados"><figcaption><span class="es">Todo en su lugar</span><span class="en">Everything in place</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-car.webp" alt="Uso en el auto"><figcaption><span class="es">En el camino</span><span class="en">On the road</span></figcaption></figure>
-      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/co-b1.webp" alt="Campaña Living Coral"><figcaption>Living Coral</figcaption></figure>
-      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/co-b2.webp" alt="Campaña Botanic"><figcaption>Botanic</figcaption></figure>
-      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/co-b3.webp" alt="Campaña Ocean Wave"><figcaption>Ocean Wave</figcaption></figure>
-    </div>
-    <div class="stats rv"><div><b>4</b><span class="es">conceptos iniciales</span><span class="en">initial concepts</span></div><div><b>3</b><span class="es">prototipos impresos en 3D</span><span class="en">3D-printed prototypes</span></div><div><b>3</b><span class="es">colores de marca</span><span class="en">brand colors</span></div><div><b>1</b><span class="es">Proyecto Favorito en Inventarium</span><span class="en">Favorite Project at Inventarium</span></div></div>
-    <div class="use rv"><h3><span class="es">Un día con CORAL</span><span class="en">A day with CORAL</span></h3>
-      <ol>
-        <li><b class="es">Prepara</b><b class="en">Prepare</b><span class="es">El icepack de la tapa mantiene la insulina fresca durante el día.</span><span class="en">An ice pack in the lid keeps insulin cool all day.</span></li>
-        <li><b class="es">Organiza</b><b class="en">Organize</b><span class="es">Cada insumo tiene su lugar: viales, plumas, agujas y glucómetro.</span><span class="en">Every supply has its place: vials, pens, needles and glucose meter.</span></li>
-        <li><b class="es">Llévalo</b><b class="en">Carry it</b><span class="es">Entra en la mochila o el portavasos del auto como cualquier termo.</span><span class="en">Fits in a backpack or a car cup holder like any thermos.</span></li>
-        <li><b class="es">Úsalo sin pena</b><b class="en">Use it freely</b><span class="es">Se abre de un clic en la oficina o el café, sin parecer un botiquín.</span><span class="en">Opens with one click at the office or a café, without looking like a medical kit.</span></li>
-      </ol></div>
-    <div class="brand rv"><h3><span class="es">Tres colores, tres personalidades</span><span class="en">Three colors, three personalities</span></h3><p class="es">Diseñé la marca para que nadie sienta que carga un dispositivo médico. Cada color es una forma distinta de vivir con diabetes: <b>Living Coral</b> para quien quiere un accesorio con presencia, <b>Botanic</b> para la rutina tranquila de oficina y café, y <b>Ocean Wave</b> para quien viaja y está al aire libre. Además hice el manual de uso y el empaque, para que la experiencia empiece desde que se abre la caja.</p><p class="en">I designed the brand so no one feels like they're carrying a medical device. Each color reflects a different way of living with diabetes: <b>Living Coral</b> for a bold statement piece, <b>Botanic</b> for a calm office-and-coffee routine, and <b>Ocean Wave</b> for travel and the outdoors. I also created the user manual and packaging, so the experience starts the moment the box opens.</p></div>
-    <p class="quote rv">"<span class="es">Un diseñador debe intentar mejorar la vida de las personas.</span><span class="en">A designer should try to improve people's lives.</span>"<cite>Dieter Rams · <span class="es">la frase que guió CORAL</span><span class="en">the line that guided CORAL</span></cite></p>
-    <div class="facts rv">
-      <div><h4 class="es">Rol y responsabilidades</h4><h4 class="en">Role and responsibilities</h4><p class="es">Líder del proyecto. Propuesta individual seleccionada como base del concepto. Responsable de la dirección de la síntesis final, el modelado funcional (con Alexis Martínez), la validación con usuarios, el branding y sus tres campañas, el manual de uso y la impresión 3D de los tres prototipos.</p><p class="en">Project lead. Individual proposal selected as the basis of the concept. Responsible for directing the final synthesis, functional CAD (with Alexis Martínez), user testing, the branding and its three campaigns, the user manual and 3D printing all three prototypes.</p></div>
-      <div><h4 class="es">Áreas</h4><h4 class="en">Areas</h4><ul><li class="es">Modelado funcional</li><li class="en">Functional CAD</li><li class="es">Validación</li><li class="en">User testing</li><li>Branding</li><li class="es">Manual</li><li class="en">Manual</li><li class="es">Impresión 3D</li><li class="en">3D printing</li></ul></div>
-      <div><h4 class="es">Herramientas</h4><h4 class="en">Tools</h4><p class="es">Fusion 360 · Bambu Lab · Twinmotion · renders asistidos con IA</p><p class="en">Fusion 360 · Bambu Lab · Twinmotion · AI-assisted renders</p></div>
-      <div><h4 class="es">En colaboración con</h4><h4 class="en">In collaboration with</h4><p>Froilán Esquinca<br>Diego Martínez<br>Diego Prieto</p></div>
-    </div>
-  </div>
+<div class="case rv"><a class="casebtn" href="coral.html"><span><span class="es">Ver caso completo</span><span class="en">See full case study</span></span><i aria-hidden="true">→</i></a><span class="casehint"><span class="es">Origen, prototipos, branding y lanzamiento</span><span class="en">Origin, prototypes, branding and launch</span></span></div>
+</div>
 </section>
 
 <!-- HARAKINA -->
@@ -771,61 +680,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
     <p class="tldr-t rv"><span class="es">En 20 segundos</span><span class="en">In 20 seconds</span></p>
     <div class="tldr rv"><div><b><span class="es">El reto</span><span class="en">The challenge</span></b><p class="es">Un embarcadero para la Presa de Aguamilpa, donde el agua sube y baja durante el año.</p><p class="en">A dock for the Aguamilpa Dam, where the water rises and falls through the year.</p></div><div><b><span class="es">La solución</span><span class="en">The solution</span></b><p class="es">Muelle modular sobre pontones con espuma que flota con la presa y crece por módulos.</p><p class="en">A modular dock on foam-filled pontoons that floats with the dam and grows by modules.</p></div><div><b><span class="es">Rol</span><span class="en">Role</span></b><p class="es">Co-líder: investigación con la comunidad, planos, dirección del 3D y comunicación.</p><p class="en">Co-lead: community research, drawings, 3D direction and communication.</p></div><div><b><span class="es">El resultado</span><span class="en">The result</span></b><p class="es">Reconocido por la Fundación Biósfera de Álica 2025. Inversión estimada de $1.33 millones MXN.</p><p class="en">Recognized by the Biósfera de Álica Foundation 2025. Estimated investment: $1.33M MXN.</p></div></div>
     <p class="tools rv"><b><span class="es">Herramientas</span><span class="en">Tools</span></b> <span class="es">Fusion 360 · Twinmotion · Canva · Gemini (edición de imágenes)</span><span class="en">Fusion 360 · Twinmotion · Canva · Gemini (image editing)</span></p>
-    <div class="gv rv" data-src="https://drive.google.com/file/d/130y_PnIY1dXO5b-jahPjqmhVdrqv9v1Y/preview"><button type="button"><img loading="lazy" decoding="async" src="img/hk-aerial2.webp" alt=""><span class="pl" aria-hidden="true">▶</span><span class="lb"><span class="es">Ver video del proyecto</span><span class="en">Watch the project video</span></span></button></div>
-    <details class="more"><summary><span class="es">Ver el proceso completo</span><span class="en">See the full process</span></summary><div class="story">
-      <div class="rv"><h3><span class="es">El reto</span><span class="en">The brief</span></h3><p class="es">La Fundación Biósfera de Álica nos pidió un embarcadero para la Presa de Aguamilpa, donde el nivel del agua sube y baja durante el año. Una estructura fija queda inútil en temporada seca, y la comunidad necesitaba pescar y recibir visitantes todo el año.</p><p class="en">The Biósfera de Álica Foundation asked us for a dock at the Aguamilpa Dam, where the water level rises and falls throughout the year. A fixed structure is useless in the dry season, and the community needed to fish and host visitors year-round.</p></div>
-      <div class="rv"><h3><span class="es">Escuchar antes de dibujar</span><span class="en">Listening before drawing</span></h3><p class="es">Encabecé la investigación con la comunidad y el contacto con habitantes de la región. De ese diálogo salió el nombre, Harakina, en lengua wixárika, y una regla de diseño: nada que se dañe pronto o que haya que repintar cada año.</p><p class="en">I led the research with the community and the outreach to local residents. Those conversations gave us the name, Harakina, from the Wixárika language, and one design rule: nothing that wears out early or needs repainting every year.</p></div>
-      <div class="rv"><h3><span class="es">La solución</span><span class="en">The solution</span></h3><p class="es">Un muelle modular sobre pontones rellenos de espuma, resistentes a fracturas, que flota y se adapta al nivel del agua. Los módulos se combinan en distintas formas, con sombra, abordaje de lanchas y zonas para pesca recreativa, paseos y tours locales.</p><p class="en">A modular dock on foam-filled, crack-resistant pontoons that float with the water level. The modules combine into different layouts, with shade, boat boarding and areas for recreational fishing, boat rides and local tours.</p></div>
-    </div></details>
-  </div>
-  <div class="pano"><img loading="lazy" decoding="async" data-px src="img/hk-sunset2.webp" alt="Harakina al atardecer con visitantes y las montañas de Nayarit"><p class="es">Simple, durable y de bajo mantenimiento: diseñado para la gente que lo va a usar.</p><p class="en">Simple, durable and low-maintenance: designed for the people who will use it.</p></div>
-  <div class="wrap">
-    <div class="grid">
-      <figure class="rv" style="grid-column:span 8;height:420px"><img loading="lazy" decoding="async" src="img/hk-boat.webp" alt="Lancha atracada en Harakina"><figcaption><span class="es">Abordaje de lanchas</span><span class="en">Boat boarding</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:420px;background:#fff"><img loading="lazy" decoding="async" src="img/hk-logo.webp" alt="Logotipo de Harakina" style="object-fit:contain;padding:28px"><figcaption><span class="es">Identidad</span><span class="en">Identity</span></figcaption></figure>
-    </div>
-    <div class="anat rv">
-      <h3 class="hh"><span class="es">Cómo funciona el muelle</span><span class="en">How the dock works</span></h3>
-      <div class="parts">
-        <div><b>01</b><h4 class="es">Pontones flotantes</h4><h4 class="en">Floating pontoons</h4><p class="es">Cuerpos de polietileno rellenos de espuma. Si uno se perfora, no se hunde. Flotan y suben o bajan con la presa.</p><p class="en">Foam-filled polyethylene floats: even if one is punctured, it won't sink. They rise and fall with the dam.</p></div>
-        <div><b>02</b><h4 class="es">Módulos de cubierta</h4><h4 class="en">Deck modules</h4><p class="es">Plataformas iguales que se unen como piezas. Se puede armar en L, en T o alargarlo cuando crezca la demanda.</p><p class="en">Identical platforms that lock together like puzzle pieces. The dock can be laid out as an L or a T, or extended as demand grows.</p></div>
-        <div><b>03</b><h4 class="es">Postes y anclaje</h4><h4 class="en">Posts and anchoring</h4><p class="es">Postes guía que dejan subir y bajar el muelle sin que se mueva de su lugar con el viento o las lanchas.</p><p class="en">Guide posts let the dock move up and down without drifting from wind or passing boats.</p></div>
-        <div><b>04</b><h4 class="es">Sombra y abordaje</h4><h4 class="en">Shade and boarding</h4><p class="es">Velarias tensadas para el sol de Nayarit y una zona de atraque para lanchas de pesca y paseos.</p><p class="en">Tensioned shade sails for the Nayarit sun and a berth for fishing and tour boats.</p></div>
-      </div>
-    </div>
-    <div class="biz rv">
-      <h3 class="hh"><span class="es">Más allá del objeto: cómo llega y cómo se paga</span><span class="en">Beyond the object: getting the word out and paying for it</span></h3>
-      <p class="es" style="max-width:68ch">Un muelle que nadie conoce no sirve. Por eso también diseñamos el lanzamiento y el modelo para financiarlo, pensado para una comunidad pesquera sin grandes recursos.</p>
-      <p class="en" style="max-width:68ch">A dock no one knows about is useless. So we also designed the launch campaign and the funding model, for a fishing community with limited resources.</p>
-      <div class="split">
-        <div class="col">
-          <h4 class="es">La campaña de lanzamiento</h4><h4 class="en">The launch campaign</h4>
-          <ul class="tl">
-            <li><b class="es">Radio y perifoneo</b><b class="en">Radio and loudspeaker ads</b><span class="es">"¡Aguamilpa tiene un nuevo orgullo!" Invitación a la inauguración del 25 de septiembre, con música en vivo wixárika.</span><span class="en">"Aguamilpa has a new source of pride!" An invitation to the September 25 opening, with live Wixárika music.</span></li>
-            <li><b class="es">Murales y lonas</b><b class="en">Murals and banners</b><span class="es">Una paleta de verdes, grises y arena inspirada en el arte wixárika y el paisaje de la presa.</span><span class="en">A palette of greens, greys and sand inspired by Wixárika art and the dam landscape.</span></li>
-            <li><b class="es">Trípticos y merch</b><b class="en">Brochures and merch</b><span class="es">Qué es Harakina, cómo llegar y qué hacer: pesca, paseos y tours.</span><span class="en">What Harakina is, how to get there and what to do: fishing, rides and tours.</span></li>
-            <li><b class="es">Sitio web, TikTok, Facebook y WhatsApp</b><b class="en">Website, TikTok, Facebook and WhatsApp</b><span class="es">Para turistas que planean su visita y para reservar paseos.</span><span class="en">For tourists planning a trip and booking boat rides.</span></li>
-          </ul>
-        </div>
-        <div class="col">
-          <h4 class="es">Inversión estimada</h4><h4 class="en">Estimated investment</h4>
-          <div class="bars">
-            <div><span class="es">Construcción del muelle</span><span class="en">Dock construction</span><b>$1,116,635</b><i style="--w:84%"></i></div>
-            <div><span class="es">Comunicación y lanzamiento</span><span class="en">Communication and launch</span><b>$213,550</b><i style="--w:16%"></i></div>
-            <div class="tot"><span>Total</span><b data-count="1330185">$0</b><small>MXN</small></div>
-          </div>
-          <h4 class="es" style="margin-top:22px">Fuentes de financiamiento</h4><h4 class="en" style="margin-top:22px">Funding sources</h4>
-          <ul class="fund"><li>CONAPESCA</li><li>INDESOL</li><li>INADEM</li><li class="es">Gobierno de Nayarit</li><li class="en">Nayarit Government</li><li>Crowdfunding</li></ul>
-        </div>
-      </div>
-    </div>
-    <div class="facts rv">
-      <div><h4 class="es">Rol y responsabilidades</h4><h4 class="en">Role and responsibilities</h4><p class="es">Co-líder del proyecto. Responsable de la investigación de usuario y la vinculación con pescadores y habitantes de la zona, los planos técnicos, la dirección del modelado 3D (incluido el modelado de parte del muelle), la supervisión de renders y la estrategia de comunicación y promoción.</p><p class="en">Project co-lead. Responsible for user research and outreach with local fishermen and residents, technical drawings, directing the 3D modeling (including part of the dock), supervising renders and the communication and promotion strategy.</p></div>
-      <div><h4 class="es">Áreas</h4><h4 class="en">Areas</h4><ul><li class="es">Investigación</li><li class="en">Research</li><li class="es">Planos técnicos</li><li class="en">Technical drawings</li><li class="es">Dirección de modelado</li><li class="en">CAD direction</li><li class="es">Comunicación</li><li class="en">Communication</li></ul></div>
-      <div><h4 class="es">Herramientas</h4><h4 class="en">Tools</h4><p>Fusion 360 · Twinmotion · Canva · Wix</p></div>
-      <div><h4 class="es">En colaboración con</h4><h4 class="en">In collaboration with</h4><p>Jaime Rivas<br>Froilán Esquinca<br>Diego Prieto</p></div>
-    </div>
-  </div>
+<div class="case rv"><a class="casebtn" href="harakina.html"><span><span class="es">Ver caso completo</span><span class="en">See full case study</span></span><i aria-hidden="true">→</i></a><span class="casehint"><span class="es">Investigación con la comunidad, piezas, modelo de negocio y video</span><span class="en">Community research, parts, business model and video</span></span></div>
+</div>
 </section>
 
 <!-- AMBRE -->
@@ -862,30 +718,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
     <p class="tldr-t rv"><span class="es">En 20 segundos</span><span class="en">In 20 seconds</span></p>
     <div class="tldr rv"><div><b><span class="es">El reto</span><span class="en">The challenge</span></b><p class="es">Con la marca Cocore, una aceitera que se quede en la mesa y no en la alacena.</p><p class="en">With the brand Cocore, an oil cruet that stays on the table, not in the cupboard.</p></div><div><b><span class="es">La solución</span><span class="en">The solution</span></b><p class="es">Una familia de cerámica de facetas rectas, firme en la mano: la colección Onix.</p><p class="en">A family of straight-faceted ceramics that feels solid in the hand: the Onix collection.</p></div><div><b><span class="es">Rol</span><span class="en">Role</span></b><p class="es">Investigación, 2 de 3 modelos 3D, renders y acabado del modelo maestro.</p><p class="en">Research, 2 of 3 CAD models, renders and master-model finishing.</p></div><div><b><span class="es">El resultado</span><span class="en">The result</span></b><p class="es">Modelo maestro terminado para molde de yeso y vaciado en cerámica.</p><p class="en">Master model finished for plaster molding and ceramic slip casting.</p></div></div>
     <p class="tools rv"><b><span class="es">Herramientas</span><span class="en">Tools</span></b> <span class="es">Fusion 360 · Twinmotion · Vizcom · Impresión 3D en PLA</span><span class="en">Fusion 360 · Twinmotion · Vizcom · PLA 3D printing</span></p>
-    <div class="story" style="margin-top:clamp(36px,5vw,56px)">
-      <div class="rv"><h3><span class="es">La pregunta</span><span class="en">The question</span></h3><p class="es">¿Cómo se ve una aceitera que se queda en la mesa todo el día y no en la alacena? Investigamos cómo se sirve el aceite en casa y cómo lo agarra la mano para que no gotee.</p><p class="en">What does an oil cruet look like when it lives on the table all day instead of in the cupboard? We studied how people serve oil at home and how they hold the bottle so it doesn't drip.</p></div>
-      <div class="rv"><h3><span class="es">La forma</span><span class="en">The form</span></h3><p class="es">Facetas rectas que se sienten firmes en la mano y se ven bien desde cualquier ángulo. Tres propuestas de forma (Origen, Magna y Claro) que llevaron a la colección final, Onix.</p><p class="en">Straight facets that feel solid in the hand and look good from every angle. Three form proposals (Origen, Magna and Claro) led to the final collection, Onix.</p></div>
-      <div class="rv"><h3><span class="es">El material</span><span class="en">The material</span></h3><p class="es">Diseñar para cerámica obliga a pensar en moldes, contracción y vaciado. Hicimos el modelo maestro en impresión 3D, lo lijamos y preparamos el molde de yeso.</p><p class="en">Designing for ceramics means thinking about molds, shrinkage and slip casting. We 3D printed the master model, sanded it and prepared the plaster mold.</p></div>
-    </div>
-    <div class="flow rv">
-      <div><b class="es">Modelado 3D</b><b class="en">3D model</b><span class="es">Primera forma en digital.</span><span class="en">First form in CAD.</span></div>
-      <div><b class="es">Baja fidelidad</b><b class="en">Low fidelity</b><span class="es">Ergonomía y proporción.</span><span class="en">Ergonomics and proportion.</span></div>
-      <div><b class="es">Impresión 3D</b><b class="en">3D print</b><span class="es">Modelo maestro en PLA.</span><span class="en">PLA master model.</span></div>
-      <div><b class="es">Lijado</b><b class="en">Sanding</b><span class="es">Superficie lista para molde.</span><span class="en">Surface ready to mold.</span></div>
-      <div><b class="es">Molde de yeso</b><b class="en">Plaster mold</b><span class="es">Listo para el vaciado.</span><span class="en">Ready for slip casting.</span></div>
-    </div>
-    <div class="grid">
-      <figure class="rv" style="grid-column:span 5;height:520px"><img loading="lazy" decoding="async" src="img/am-kitchen.webp" alt="Aceitera Ambre en la cocina"><figcaption><span class="es">En la mesa</span><span class="en">On the table</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 7;height:520px;background:#2b2b2b"><img loading="lazy" decoding="async" src="img/am-magna.webp" alt="Ambre Magna"><figcaption>Ambre Magna</figcaption></figure>
-      <figure class="rv" style="grid-column:span 12;height:520px"><img loading="lazy" decoding="async" src="img/am-table.webp" alt="Colección Ambre Onix en una mesa"><figcaption><span class="es">Colección Onix: aceiteras y base</span><span class="en">Onix collection: cruets and base</span></figcaption></figure>
-    </div>
-    <div class="facts rv">
-      <div><h4 class="es">Rol y responsabilidades</h4><h4 class="en">Role and responsibilities</h4><p class="es">Integrante del equipo de diseño. Responsable de la investigación de uso, el modelado 3D de dos de las tres propuestas, los renders de la familia y el acabado del modelo maestro para el molde de yeso.</p><p class="en">Design team member. Responsible for use research, CAD modeling of two of the three proposals, renders of the whole family and finishing the master model for the plaster mold.</p></div>
-      <div><h4 class="es">Áreas</h4><h4 class="en">Areas</h4><ul><li class="es">Investigación</li><li class="en">Research</li><li class="es">2 de 3 modelos 3D</li><li class="en">2 of 3 CAD models</li><li>Renders</li><li class="es">Acabado</li><li class="en">Finishing</li></ul></div>
-      <div><h4 class="es">Aprendí</h4><h4 class="en">Learned</h4><p class="es">A diseñar pensando en el material y su proceso de fabricación.</p><p class="en">To design around a material and the way it's manufactured.</p></div>
-      <div><h4 class="es">En colaboración con</h4><h4 class="en">In collaboration with</h4><p>Jaime Rivas<br>Eduardo Piña</p></div>
-    </div>
-  </div>
+<div class="case rv"><a class="casebtn" href="ambre.html"><span><span class="es">Ver caso completo</span><span class="en">See full case study</span></span><i aria-hidden="true">→</i></a><span class="casehint"><span class="es">Proceso de uso, familia completa y modelo maestro</span><span class="en">Use research, the full family and master model</span></span></div>
+</div>
 </section>
 
 <!-- ARMADURA -->
@@ -928,19 +762,9 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
         <input type="range" min="0" max="100" value="50" aria-label="Comparar versión blanca y a color">
       </div>
     </div>
-    <div class="grid">
-      <figure class="rv" style="grid-column:span 12;height:620px"><img loading="lazy" decoding="async" src="img/ar-studio.webp" alt="Armadura XIII exhibida en un estudio" style="object-position:center 35%"><figcaption><span class="es">En exhibición</span><span class="en">On display</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:460px"><img loading="lazy" decoding="async" src="img/ar-top.webp" alt="Detalle de la hombrera desde arriba"><figcaption><span class="es">Hombrera labrada</span><span class="en">Engraved pauldron</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:460px"><img loading="lazy" decoding="async" src="img/ar-back.webp" alt="Espalda con malla de escamas"><figcaption><span class="es">Malla de escamas</span><span class="en">Scale mail</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:460px"><img loading="lazy" decoding="async" src="img/ar-colorside.webp" alt="Vista lateral a color"><figcaption><span class="es">Plata, oro y piel</span><span class="en">Silver, gold and skin</span></figcaption></figure>
-    </div>
-    <div class="facts rv">
-      <div><h4 class="es">Por qué lo hice</h4><h4 class="en">Why I made it</h4><p class="es">Para llevar mi modelado a un nivel de detalle orgánico que mis proyectos funcionales no piden.</p><p class="en">To push my modeling into organic detail that my functional projects don't require.</p></div>
-      <div><h4 class="es">Áreas</h4><h4 class="en">Areas</h4><ul><li class="es">Escultura digital</li><li class="en">Digital sculpting</li><li class="es">Relieves</li><li class="en">Relief detail</li><li class="es">Preparación para impresión</li><li class="en">Print prep</li></ul></div>
-      <div><h4 class="es">Pensado para</h4><h4 class="en">Built for</h4><p class="es">Imprimirse en piezas y pintarse, o quedarse en un solo color.</p><p class="en">Print in parts and paint, or keep it a single color.</p></div>
-      <div><h4 class="es">Herramientas</h4><h4 class="en">Tools</h4><p class="es">Fusion 360 · Escultura digital asistida con IA (Claude) · Bambu Studio</p><p class="en">Fusion 360 · AI-assisted digital sculpting (Claude) · Bambu Studio</p></div>
-    </div>
-  </div>
+    
+<div class="case rv"><a class="casebtn" href="armadura.html"><span><span class="es">Ver caso completo</span><span class="en">See full case study</span></span><i aria-hidden="true">→</i></a><span class="casehint"><span class="es">Detalles de la escultura y preparación para impresión</span><span class="en">Sculpture details and print preparation</span></span></div>
+</div>
 </section>
 
 <!-- RESEARCH -->
@@ -1100,9 +924,9 @@ const mb=document.getElementById('mb'),nv=document.getElementById('nv');
 mb.addEventListener('click',()=>{const o=nv.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
 nv.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nv.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
 const imgs=['gp-kitchen','he-night2','co-red','hk-sunset2','am-hero2','gp-trio3','co-promo1','he-open','hk-aerial2','co-office','gp-final1','am-magna','co-promo2','hk-boat','he-mast','ar-studio','co-car','he-scene','co-promo3'];
-const half=(a)=>a.map(n=>'<img src="img/'+n+'.jpg" alt="" loading="lazy">').join('');
+const half=(a)=>a.map(n=>'<img src="img/'+n+'.webp" alt="" loading="lazy" decoding="async">').join('');
 const r1=document.getElementById('r1'),r2=document.getElementById('r2');
-const a1=imgs.slice(0,8),a2=imgs.slice(7);if(document.documentElement.classList.contains('lite')){r1.innerHTML=half(a1)}else{r1.innerHTML=half(a1)+half(a1);r2.innerHTML=half(a2)+half(a2);}
+const a1=imgs.slice(0,8),a2=imgs.slice(7);if(r1&&r2){if(document.documentElement.classList.contains('lite')){r1.innerHTML=half(a1)}else{r1.innerHTML=half(a1)+half(a1);r2.innerHTML=half(a2)+half(a2);}}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);const c=e.target.querySelector('[data-count]');if(c)count(c)}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
