@@ -257,6 +257,14 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
 .cvq .btns a{display:inline-flex;align-items:center;gap:8px;padding:12px 16px;border:2px solid #f4f2f8;color:#f4f2f8;text-decoration:none;font-weight:800;font-size:14px;letter-spacing:.02em;border-radius:3px;transition:background .2s,color .2s}
 .cvq .btns a.f{background:var(--v);border-color:var(--v)}
 .cvq .btns a:hover{background:#f4f2f8;color:#101013}
+.cvq .aiq{grid-column:1/-1;border-top:1px solid #2a2635;padding-top:26px}
+.cvq .aig{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.cvq .aig div{border-left:3px solid var(--v);padding-left:14px}
+.cvq .aig b{display:block;font:400 22px/1.1 'Anton',sans-serif;text-transform:uppercase;margin-bottom:6px}
+.cvq .aig p{margin:0;font-size:14.5px;line-height:1.5;color:#d9d4e8}
+.cvq .aino{margin:18px 0 0;font-size:14px;color:#b9b3cc}
+@media(max-width:980px){.cvq .aig{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cvq .aig{grid-template-columns:1fr}}
 @media(max-width:980px){.cvq .cvin{grid-template-columns:1fr}}
 </style>
 <section class="cvq" id="cv" aria-labelledby="cvh">
@@ -283,8 +291,8 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
         <div><span>Vizcom</span><i style="--w:55%"></i><em><span class="es">Intermedio</span><span class="en">Intermediate</span></em></div>
       </div>
       <p class="k" style="margin-top:22px"><span class="es">Habilidades</span><span class="en">Skills</span></p><p style="margin:0;font-size:15px;line-height:1.6;color:#ece9f5"><span class="es">Investigación de usuario · Diseño para manufactura · Prototipado e impresión 3D · Render y video · Branding de producto · Liderazgo de equipos</span><span class="en">User research · Design for manufacturing · Prototyping and 3D printing · Rendering and video · Product branding · Team leadership</span></p>
-      <p class="ai es"><b>IA aplicada al diseño:</b> Gemini para edición de imágenes, Vizcom para renders desde bocetos y Claude como apoyo en desarrollo web y modelado.</p>
-      <p class="ai en"><b>AI in my workflow:</b> Gemini for image editing, Vizcom for sketch-to-render and Claude for support in web development and modeling.</p>
+      <p class="k" style="margin-top:22px"><span class="es">Proyectos con</span><span class="en">Projects with</span></p><p style="margin:0;font-size:15px;line-height:1.6;color:#ece9f5">Betterware · Stanley Black &amp; Decker (DeWalt) · Cocore · <span class="es">Fundación Biósfera de Álica</span><span class="en">Biósfera de Álica Foundation</span></p>
+      
     </div>
     <div class="rv">
       <p class="k"><span class="es">Reconocimientos</span><span class="en">Recognition</span></p>
@@ -300,6 +308,18 @@ figure img,.grid figure,.gal figure,.heroimg img{border-radius:3px!important}
         <a href="https://wa.me/528129398523">WhatsApp</a>
         <a href="#proyectos"><span class="es">Ver proyectos</span><span class="en">See projects</span></a>
       </div>
+    </div>
+
+    <div class="aiq rv">
+      <p class="k"><span class="es">IA en mi proceso de diseño</span><span class="en">AI in my design process</span></p>
+      <div class="aig">
+        <div><b>Gemini</b><p class="es">Edición y mejora de imágenes: limpieza de fondos, escenas de uso y ambientación de renders (CORAL, Harakina, Gordita Press).</p><p class="en">Image editing and enhancement: background cleanup, use scenes and render staging (CORAL, Harakina, Gordita Press).</p></div>
+        <div><b>Vizcom</b><p class="es">De boceto a render en minutos para explorar más formas antes de modelar (familia Ambre).</p><p class="en">Sketch to render in minutes to explore more forms before modeling (Ambre family).</p></div>
+        <div><b>Claude</b><p class="es">Desarrollo de este portafolio web, apoyo en la escultura digital de Armadura XIII y en la redacción de documentos.</p><p class="en">Development of this web portfolio, support for the Armadura XIII digital sculpture and document writing.</p></div>
+        <div><b><span class="es">Investigación</span><span class="en">Research</span></b><p class="es">Primer autor de un estudio sobre co-creación con IA, autoeficacia creativa y sustentabilidad en estudiantes de diseño.</p><p class="en">First author of a study on AI co-creation, creative self-efficacy and sustainability in design students.</p></div>
+      </div>
+      <p class="aino es">La IA acelera la exploración y la visualización; las decisiones de diseño, el modelado CAD y la validación con usuarios se hacen a mano y en equipo.</p>
+      <p class="aino en">AI speeds up exploration and visualization; design decisions, CAD modeling and user validation are done by hand and as a team.</p>
     </div>
   </div>
 </section>
