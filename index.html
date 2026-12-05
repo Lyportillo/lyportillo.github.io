@@ -27,17 +27,25 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 :focus-visible{outline:3px solid var(--v2);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
+.wd>i{display:inline-block;font-style:normal;transform:translateY(110%);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.split.in .wd>i{transform:none}
+.tilt{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+#cur{position:fixed;left:0;top:0;width:14px;height:14px;border-radius:50%;background:#a78bfa;mix-blend-mode:difference;pointer-events:none;z-index:300;transform:translate(-50%,-50%);transition:width .25s,height .25s,opacity .3s;opacity:0}
+#cur.big{width:56px;height:56px}
+@media (hover:none){#cur{display:none}}
 </style>
 </head>
 <body>
 
 <style>
-#prog{position:fixed;top:0;left:0;right:0;height:8px;z-index:80;pointer-events:none}
-#prog .line{position:absolute;left:0;top:0;height:6px;width:var(--p,0%);background:linear-gradient(90deg,#5b21b6,#7c3aed 55%,#a78bfa);filter:url(#spray);box-shadow:0 0 18px rgba(167,139,250,.55)}
-#prog .drip{position:absolute;top:4px;width:4px;border-radius:0 0 4px 4px;background:#7c3aed;height:0;transition:height 1.2s cubic-bezier(.3,.6,.2,1)}
-#prog .drip::after{content:"";position:absolute;left:50%;bottom:-4px;width:7px;height:7px;border-radius:50%;background:inherit;transform:translateX(-50%)}
-#prog .can{position:absolute;top:-2px;left:var(--p,0%);width:30px;transform:translateX(-60%) rotate(var(--r,0deg));filter:drop-shadow(0 0 8px rgba(167,139,250,.9))}
-#prog .mist{position:absolute;top:-10px;left:var(--p,0%);width:40px;height:26px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(196,181,253,.55),transparent);opacity:var(--m,0);transition:opacity .3s}
+#prog{position:fixed;top:0;left:0;right:0;height:44px;z-index:80;pointer-events:none}
+#prog .paint{position:absolute;left:0;top:0;height:44px;width:var(--p,0%);overflow:hidden;transition:width .12s linear}
+#prog .line{position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#4c1d95,#7c3aed 60%,#8b5cf6);filter:url(#spray);box-shadow:0 0 16px rgba(167,139,250,.5)}
+#prog .drips{position:absolute;left:0;top:4px;width:100vw;height:40px;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22240%22%20height%3D%2240%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c3aed%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235b21b6%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg%20fill%3D%22url%28%23g%29%22%3E%3Cpath%20d%3D%22M1.9%200%20Q3.9%203%203.9%206%20L4.6%209.0%20A2.3%202.3%200%201%200%207.4%209.0%20L8.1%206%20Q8.1%203%2010.1%200Z%22/%3E%3Cellipse%20cx%3D%225.5%22%20cy%3D%229.8%22%20rx%3D%220.5%22%20ry%3D%220.9%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M31.5%200%20Q33.5%203%2033.5%206%20L33.9%2022.0%20A1.7%201.7%200%201%200%2036.2%2022.0%20L36.6%206%20Q36.6%203%2038.6%200Z%22/%3E%3Cellipse%20cx%3D%2234.7%22%20cy%3D%2222.6%22%20rx%3D%220.4%22%20ry%3D%220.7%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M51.2%200%20Q53.2%203%2053.2%206%20L53.9%2022.0%20A2.8%202.8%200%201%200%2057.5%2022.0%20L58.2%206%20Q58.2%203%2060.2%200Z%22/%3E%3Cellipse%20cx%3D%2255.1%22%20cy%3D%2223.0%22%20rx%3D%220.6%22%20ry%3D%221.1%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M76.1%200%20Q78.1%203%2078.1%206%20L78.5%2016.0%20A1.8%201.8%200%201%200%2080.9%2016.0%20L81.4%206%20Q81.4%203%2083.4%200Z%22/%3E%3Cellipse%20cx%3D%2279.3%22%20cy%3D%2216.7%22%20rx%3D%220.4%22%20ry%3D%220.7%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M96.0%200%20Q98.0%203%2098.0%206%20L98.5%2016.0%20A1.8%201.8%200%201%200%20100.8%2016.0%20L101.3%206%20Q101.3%203%20103.3%200Z%22/%3E%3Cellipse%20cx%3D%2299.3%22%20cy%3D%2216.7%22%20rx%3D%220.4%22%20ry%3D%220.7%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M114.8%200%20Q116.8%203%20116.8%206%20L117.6%209.0%20A2.7%202.7%200%201%200%20121.1%209.0%20L121.8%206%20Q121.8%203%20123.8%200Z%22/%3E%3Cellipse%20cx%3D%22118.7%22%20cy%3D%2210.0%22%20rx%3D%220.6%22%20ry%3D%221.1%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M150.5%200%20Q152.5%203%20152.5%206%20L153.2%206.0%20A2.8%202.8%200%201%200%20156.7%206.0%20L157.5%206%20Q157.5%203%20159.5%200Z%22/%3E%3Cellipse%20cx%3D%22154.4%22%20cy%3D%227.0%22%20rx%3D%220.6%22%20ry%3D%221.1%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M184.9%200%20Q186.9%203%20186.9%206%20L187.6%209.0%20A2.4%202.4%200%201%200%20190.7%209.0%20L191.3%206%20Q191.3%203%20193.3%200Z%22/%3E%3Cellipse%20cx%3D%22188.6%22%20cy%3D%229.9%22%20rx%3D%220.5%22%20ry%3D%221.0%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M203.4%200%20Q205.4%203%20205.4%206%20L206.3%2012.0%20A3.3%203.3%200%201%200%20210.5%2012.0%20L211.4%206%20Q211.4%203%20213.4%200Z%22/%3E%3Cellipse%20cx%3D%22207.7%22%20cy%3D%2213.2%22%20rx%3D%220.7%22%20ry%3D%221.3%22%20fill%3D%22%23ddd6fe%22%20opacity%3D%22.55%22/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/240px 40px;transform-origin:top;animation:ooze 3.2s ease-in-out infinite alternate}
+@keyframes ooze{to{transform:scaleY(1.12)}}
+#prog .can{position:absolute;top:-4px;left:var(--p,0%);width:30px;transform:translateX(-55%) rotate(var(--r,0deg));filter:drop-shadow(0 0 8px rgba(167,139,250,.9));transition:left .12s linear}
+#prog .mist{position:absolute;top:-14px;left:var(--p,0%);width:54px;height:34px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(196,181,253,.6),transparent);opacity:var(--m,0);transition:opacity .3s,left .12s linear}
 .nav{position:sticky;top:0;z-index:60;display:flex;align-items:center;gap:14px;padding:8px max(5vw,18px);background:rgba(20,20,22,.82);backdrop-filter:blur(12px);border-bottom:1px solid #26262a}
 .nav .logo{margin-right:auto;display:block;width:62px;transition:transform .3s}
 .nav .logo:hover{transform:rotate(-8deg) scale(1.08)}
@@ -52,7 +60,8 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 @media(max-width:760px){.menu{display:grid}.nav nav{position:fixed;inset:57px 0 auto 0;flex-direction:column;background:var(--ch);padding:12px max(5vw,18px) 22px;border-bottom:1px solid #26262a;transform:translateY(-130%);transition:transform .35s}.nav nav.open{transform:none}.nav nav a{font-size:20px;padding:14px}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="spray"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></svg>
-<div id="prog" aria-hidden="true"><div class="line"></div><div class="mist"></div><img class="can" src="img/ly-purple.png" alt=""></div>
+<div id="cur" aria-hidden="true"></div>
+<div id="prog" aria-hidden="true"><div class="paint"><div class="line"></div><div class="drips"></div></div><div class="mist"></div><img class="can" src="img/ly-purple.png" alt=""></div>
 <header class="nav">
   <a class="logo" href="#top" aria-label="LY, inicio"><img src="img/ly-purple.png" alt="LY"></a>
   <nav id="nv">
@@ -209,6 +218,9 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- GORDITA -->
 <style>
 #gordita{background:#f2f9e6;color:#173a0c}
+#gordita::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 20% 30%,rgba(155,210,60,.18) 0 38px,transparent 39px),radial-gradient(circle at 70% 60%,rgba(155,210,60,.12) 0 60px,transparent 61px),radial-gradient(rgba(59,125,18,.12) 1.5px,transparent 1.6px);background-size:520px 520px,700px 700px,22px 22px;animation:float 40s linear infinite;pointer-events:none}
+@keyframes float{to{background-position:520px 260px,-700px 350px,22px 22px}}
+.w>.wrap,.w>.pano{position:relative;z-index:1}
 #gordita h2{font:400 clamp(60px,9vw,128px)/.88 'Lilita One';color:#3b7d12}
 #gordita .chip{background:#173a0c;color:#f2f9e6}
 #gordita .heroimg{aspect-ratio:16/10;box-shadow:0 40px 80px -30px rgba(23,58,12,.45)}
@@ -283,6 +295,9 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- HELIOS -->
 <style>
 #helios{background:#0f0f10;color:#f4f2ea}
+#helios::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(254,189,17,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(254,189,17,.06) 1px,transparent 1px);background-size:48px 48px;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at 60% 20%,#000,transparent 75%);mask-image:radial-gradient(ellipse at 60% 20%,#000,transparent 75%)}
+#helios .heroimg::after{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg,transparent 0 70%,rgba(254,189,17,.3) 78%,transparent 86%);animation:spin 6s linear infinite;mix-blend-mode:screen;pointer-events:none}
+@keyframes spin{to{transform:rotate(360deg)}}
 #helios::before{content:"";position:absolute;inset:0 0 auto 0;height:18px;background:repeating-linear-gradient(-45deg,#febd11 0 24px,#0f0f10 24px 48px);background-size:68px 18px;animation:haz 3s linear infinite}
 @keyframes haz{to{background-position:68px 0}}
 #helios h2{font:700 clamp(60px,10vw,140px)/.86 'Oswald';text-transform:uppercase;color:#febd11}
@@ -297,7 +312,7 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 #helios .grid figcaption{background:#febd11;color:#0f0f10}
 #helios .facts>div{background:#febd11;color:#0f0f10}
 #helios .facts li{background:#0f0f10;color:#febd11}
-.media{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px;margin-top:clamp(40px,5vw,64px)}
+.media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:clamp(40px,5vw,64px)}
 .vid{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;border:2px solid #febd11}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vid .poster{position:absolute;inset:0;display:block;text-decoration:none}
@@ -309,6 +324,8 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 .m3d{border-radius:16px;border:2px solid #febd11;padding:24px;display:flex;flex-direction:column;gap:12px;justify-content:center;background:radial-gradient(circle at 70% 20%,rgba(254,189,17,.18),transparent 60%)}
 .m3d h3{margin:0;font:700 28px/1.05 'Oswald';text-transform:uppercase;color:#febd11}
 .m3d p{margin:0 0 6px;font-size:15px;color:#d8d5ca}
+.tabs3d{display:flex;gap:6px;flex-wrap:wrap}.tabs3d button{all:unset;cursor:pointer;padding:8px 12px;border-radius:10px;border:1.5px solid #febd11;color:#febd11;font-weight:700;font-size:14px}.tabs3d button[aria-selected=true]{background:#febd11;color:#0f0f10}
+.v3d{position:relative;flex:1;min-height:320px;border-radius:12px;overflow:hidden;background:#1a1a1a;display:grid;place-items:center}.v3d iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .m3d a{display:flex;justify-content:space-between;align-items:center;min-height:48px;border:1.5px solid #febd11;border-radius:12px;padding:10px 16px;text-decoration:none;font-weight:700;color:#febd11;transition:background .2s,color .2s}
 .m3d a:hover{background:#febd11;color:#0f0f10}
 .sk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:18px;padding-bottom:16px}
@@ -350,10 +367,13 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
       <div class="vid" id="vid" data-yt="D_qbZvlJKpk"><a class="poster" href="https://youtu.be/D_qbZvlJKpk"><img src="img/he-scene.jpg" alt="Ver video del producto"><span class="play" aria-hidden="true"></span></a></div>
       <div class="m3d">
         <h3><span class="es">Explora el modelo 3D</span><span class="en">Explore the 3D model</span></h3>
-        <p class="es">Gíralo, ábrelo y recórrelo en el visor de Autodesk.</p><p class="en">Rotate, open and walk around it in the Autodesk viewer.</p>
-        <a href="https://a360.co/4oCrWIL"><span class="es">Recorrido</span><span class="en">Walkthrough</span><span>↗</span></a>
-        <a href="https://a360.co/3XTwak6"><span class="es">Ensamble abierto</span><span class="en">Open assembly</span><span>↗</span></a>
-        <a href="https://a360.co/3XTw5wO"><span class="es">Ensamble cerrado</span><span class="en">Closed assembly</span><span>↗</span></a>
+        <p class="es">Gíralo, ábrelo y recórrelo aquí mismo.</p><p class="en">Rotate, open and explore it right here.</p>
+        <div class="tabs3d" role="tablist">
+          <button role="tab" aria-selected="true" data-src="https://a360.co/3XTwak6"><span class="es">Abierto</span><span class="en">Open</span></button>
+          <button role="tab" aria-selected="false" data-src="https://a360.co/3XTw5wO"><span class="es">Cerrado</span><span class="en">Closed</span></button>
+          <button role="tab" aria-selected="false" data-src="https://a360.co/4oCrWIL"><span class="es">Recorrido</span><span class="en">Walkthrough</span></button>
+        </div>
+        <div class="v3d" id="v3d"><a href="https://a360.co/3XTwak6" class="v3dlink"><span class="es">Abrir visor 3D</span><span class="en">Open 3D viewer</span> ↗</a></div>
       </div>
     </div>
     <div class="facts rv">
@@ -368,6 +388,11 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- CORAL -->
 <style>
 #coral{background:#1b2440;color:#f7ece7}
+#bub{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.reef{position:absolute;right:-2vw;bottom:-10px;width:min(46vw,560px);opacity:.22;z-index:0;pointer-events:none}
+.reef .br{transform-box:fill-box;transform-origin:50% 100%;animation:sway 6s ease-in-out infinite alternate}
+.reef .b2{animation-duration:7.5s}.reef .b3{animation-duration:5s;animation-direction:alternate-reverse}
+@keyframes sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
 #coral::before{content:"";position:absolute;right:-20vw;top:10%;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,rgba(236,122,110,.28),transparent 62%);animation:breathe 9s ease-in-out infinite}
 @keyframes breathe{50%{transform:scale(1.12) translateY(4%)}}
 #coral h2{font:700 clamp(70px,11vw,160px)/.84 'Barlow Condensed';letter-spacing:5px;color:#ec7a6e}
@@ -380,6 +405,8 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 .origin h3{font:700 clamp(30px,3.4vw,44px)/1 'Barlow Condensed';margin:0 0 12px;color:#ec7a6e}
 .origin .imgs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .origin .imgs img{border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+.poster{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.poster:hover{transform:translateY(-10px) rotate(-1.5deg)}
 .brand{margin-top:clamp(40px,5vw,64px);max-width:72ch}
 .brand h3{font:700 clamp(28px,3vw,40px)/1 'Barlow Condensed';margin:0 0 10px;color:#ec7a6e}
 .quote{font:500 clamp(28px,3.4vw,46px)/1.12 'Barlow Condensed';margin:clamp(48px,6vw,84px) 0 0;max-width:26ch}
@@ -387,6 +414,8 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 @media(max-width:820px){.origin{grid-template-columns:1fr}}
 </style>
 <section class="band w" id="coral">
+  <canvas id="bub" aria-hidden="true"></canvas>
+  <svg class="reef" viewBox="0 0 400 300" aria-hidden="true"><g fill="none" stroke="#ec7a6e" stroke-width="7" stroke-linecap="round"><path class="br b1" d="M200 300 C200 230 190 190 160 150 M190 210 C215 180 235 170 250 130 M168 160 C150 130 140 110 145 80 M232 160 C260 150 280 120 285 95"/><path class="br b2" d="M90 300 C95 260 80 230 60 210 M85 250 C105 235 115 215 112 190"/><path class="br b3" d="M320 300 C318 250 335 220 360 200 M326 245 C305 230 300 210 305 185"/></g></svg>
   <div class="wrap">
     <div class="head">
       <div class="rv">
@@ -407,15 +436,15 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
       <div class="imgs rv"><img src="img/co-ind1.jpg" alt="Compartimentos modulares abiertos"><img src="img/co-ind3.jpg" alt="Vista explosionada de compartimentos"><img src="img/co-ind4.jpg" alt="Variantes de material"><img src="img/co-ind2.jpg" alt="Compartimento individual"></div>
     </div>
     <div class="grid">
-      <figure class="rv" style="grid-column:span 5;height:520px;background:#1d273a"><img style="object-fit:contain" src="img/co-explode1.jpg" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 7;height:520px"><img src="img/co-box.jpg" alt="CORAL azul saliendo de su empaque"><figcaption><span class="es">Prototipo y empaque</span><span class="en">Prototype and packaging</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 5;height:auto;aspect-ratio:820/930;background:#1d273a"><img src="img/co-explode1.jpg" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 7;height:auto;aspect-ratio:820/930"><img src="img/co-box.jpg" alt="CORAL azul saliendo de su empaque"><figcaption><span class="es">Prototipo y empaque</span><span class="en">Prototype and packaging</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-office.jpg" alt="Uso en la oficina"><figcaption><span class="es">En la oficina</span><span class="en">At the office</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-vial.jpg" alt="Vial de insulina en su soporte"><figcaption><span class="es">Insulina protegida</span><span class="en">Protected insulin</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-kit.jpg" alt="Insumos organizados"><figcaption><span class="es">Todo en su lugar</span><span class="en">Everything in place</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-car.jpg" alt="Uso en el auto"><figcaption><span class="es">En el camino</span><span class="en">On the road</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:300px"><img src="img/co-promo1.jpg" alt="Campaña Living Coral"><figcaption>Living Coral</figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:300px"><img src="img/co-promo3.jpg" alt="Campaña Botanic"><figcaption>Botanic</figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:300px"><img src="img/co-promo2.jpg" alt="Campaña Ocean Wave"><figcaption>Ocean Wave</figcaption></figure>
+      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img src="img/co-b1.jpg" alt="Campaña Living Coral"><figcaption>Living Coral</figcaption></figure>
+      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img src="img/co-b2.jpg" alt="Campaña Botanic"><figcaption>Botanic</figcaption></figure>
+      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img src="img/co-b3.jpg" alt="Campaña Ocean Wave"><figcaption>Ocean Wave</figcaption></figure>
     </div>
     <div class="brand rv"><h3><span class="es">Tres colores, tres personalidades</span><span class="en">Three colors, three personalities</span></h3><p class="es">Diseñé la marca para que nadie sienta que carga un dispositivo médico. Cada color es una forma distinta de vivir con diabetes: <b>Living Coral</b> para quien quiere un accesorio con presencia, <b>Botanic</b> para la rutina tranquila de oficina y café, y <b>Ocean Wave</b> para quien viaja y está al aire libre. Además hice el manual de uso y el empaque, para que la experiencia empiece desde que se abre la caja.</p><p class="en">I designed the brand so nobody feels they carry a medical device. Each color is a different way of living with diabetes: <b>Living Coral</b> for those who want a bold accessory, <b>Botanic</b> for a calm office-and-coffee routine, and <b>Ocean Wave</b> for travelers and outdoor life. I also made the user manual and packaging, so the experience starts when the box opens.</p></div>
     <p class="quote rv">"<span class="es">Un diseñador debe intentar mejorar la vida de las personas.</span><span class="en">A designer should try to improve people's lives.</span>"<cite>Dieter Rams · <span class="es">la frase que guió CORAL</span><span class="en">the line that guided CORAL</span></cite></p>
@@ -431,6 +460,9 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- HARAKINA -->
 <style>
 #harakina{background:linear-gradient(180deg,#062f3c,#0a5466 60%,#0d7380);color:#ecfbfa}
+#harakina::before,#harakina::after{content:"";position:absolute;left:0;width:200%;height:120px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='120'%3E%3Cpath d='M0 60 Q100 20 200 60 T400 60 T600 60 T800 60 V120 H0Z' fill='%23ffffff' fill-opacity='.06'/%3E%3C/svg%3E") repeat-x 0 0/800px 120px;animation:wave 14s linear infinite;pointer-events:none}
+#harakina::before{top:38%}#harakina::after{bottom:0;animation-duration:9s;animation-direction:reverse;opacity:.8}
+@keyframes wave{to{transform:translateX(-800px)}}
 #harakina h2{font:800 clamp(64px,10vw,140px)/.88 'Baloo 2';color:#ffd166}
 #harakina .chip{background:#ffd166;color:#062f3c}
 #harakina .heroimg{aspect-ratio:16/10}
@@ -540,6 +572,9 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- AMBRE -->
 <style>
 #ambre{background:#f3ebe1;color:#46270f}
+@property --lx{syntax:'<percentage>';inherits:false;initial-value:30%}
+#ambre::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 50% 40% at var(--lx) 20%,rgba(255,255,255,.75),transparent 70%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .27 0 0 0 0 .15 0 0 0 0 .06 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");animation:lamp 18s ease-in-out infinite alternate;pointer-events:none}
+@keyframes lamp{to{--lx:75%}}
 #ambre h2{font:italic 500 clamp(80px,12vw,180px)/.82 'Fraunces';color:#c4702a;letter-spacing:-4px}
 #ambre .heroimg{aspect-ratio:4/5;max-height:620px}
 #ambre .grid figcaption{background:#46270f;color:#f3ebe1}
@@ -580,8 +615,6 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
     <div class="grid">
       <figure class="rv" style="grid-column:span 5;height:520px"><img src="img/am-kitchen.jpg" alt="Aceitera Ambre en la cocina"><figcaption><span class="es">En la mesa</span><span class="en">On the table</span></figcaption></figure>
       <figure class="rv" style="grid-column:span 7;height:520px;background:#2b2b2b"><img src="img/am-magna.jpg" alt="Ambre Magna"><figcaption>Ambre Magna</figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:420px;background:#2b2b2b"><img src="img/am-claro.jpg" alt="Ambre Claro"><figcaption>Ambre Claro</figcaption></figure>
-      <figure class="rv" style="grid-column:span 8;height:420px;background:#2b2b2b"><img src="img/am-origen.jpg" alt="Bases Ambre Origen"><figcaption>Ambre Origen</figcaption></figure>
       <figure class="rv" style="grid-column:span 12;height:520px"><img src="img/am-table.jpg" alt="Colección Ambre Onix en una mesa"><figcaption><span class="es">Colección Onix: aceiteras y base</span><span class="en">Onix collection: cruets and base</span></figcaption></figure>
     </div>
     <div class="facts rv">
@@ -596,6 +629,7 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- ARMADURA -->
 <style>
 #armadura{background:radial-gradient(ellipse 70% 60% at 30% 40%,#2b2b31,#0e0e10 75%);color:#ecebe6}
+#armadura::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 0,transparent 13px,rgba(212,176,98,.08) 14px,transparent 16px) 0 0/30px 22px;-webkit-mask-image:linear-gradient(90deg,#000,transparent 60%);mask-image:linear-gradient(90deg,#000,transparent 60%);pointer-events:none}
 #armadura h2{font:800 clamp(44px,6vw,96px)/1 'Cinzel',serif;padding:.08em 0;position:relative;z-index:2;letter-spacing:2px;background:linear-gradient(180deg,#f4f4f2 20%,#9b9ba3 60%,#d4b062 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 #armadura .chip{background:#d4b062;color:#0e0e10}
 #armadura .no{color:#d4b062}
@@ -699,8 +733,10 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <style>
 .about{background:var(--ch)}
 .ab{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:start}
-.photo{position:sticky;top:90px;aspect-ratio:4/5;border-radius:22px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 30px 60px -20px rgba(124,58,237,.5)}
+.photo{position:relative;aspect-ratio:4/5;border-radius:22px;overflow:hidden;transform:rotate(-2deg);box-shadow:0 30px 60px -20px rgba(124,58,237,.5)}
 .photo>img{width:100%;height:100%;object-fit:cover}
+.phwrap{position:relative;padding-bottom:40px}
+.phtag{position:absolute;left:-18px;bottom:-14px;width:34%;transform:rotate(-10deg);filter:drop-shadow(0 8px 18px rgba(0,0,0,.6))}
 .photo .tg{position:absolute;right:12px;bottom:12px;width:24%;opacity:.95;filter:drop-shadow(0 6px 16px rgba(0,0,0,.6));transform:rotate(-8deg)}
 .about h2{font-size:clamp(46px,6.4vw,90px);margin:0 0 22px}
 .about p{max-width:62ch}
@@ -715,7 +751,7 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 </style>
 <section class="band about" id="sobre">
   <div class="wrap ab">
-    <div class="photo rv"><img src="img/me3.jpg" alt="Retrato de Yael"><img class="tg" src="img/ly-purple.png" alt=""></div>
+    <div class="phwrap rv"><div class="photo"><img src="img/me4.jpg" alt="Retrato de Yael en tonos morados"></div><img class="phtag" src="img/ly-purple.png" alt=""></div>
     <div class="rv">
       <h2 class="t"><span class="es">Sobre mí</span><span class="en">About</span></h2>
       <p class="big es">De niño pasaba las tardes en el taller de mi abuelo desarmando aparatos solo para ver cómo funcionaban. Hoy sigo haciendo lo mismo, pero al revés: entiendo las piezas para crear nuevas.</p>
@@ -741,11 +777,14 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 <!-- CONTACT -->
 <style>
 .contact{background:var(--v);color:#fff;position:relative;overflow:hidden}
-.contact::before{content:"";position:absolute;inset:0;background:url(img/doodles.png) 0 0/520px;opacity:.1;animation:drift 120s linear infinite}
+.contact::before{content:none}
+.cmq{position:absolute;left:0;top:18px;white-space:nowrap;font:400 clamp(60px,9vw,130px)/1 'Anton';text-transform:uppercase;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.22);animation:mq 30s linear infinite;pointer-events:none}
+.cmq.b{top:auto;bottom:18px;animation-direction:reverse;-webkit-text-stroke-color:rgba(255,255,255,.14)}
+@keyframes mq{to{transform:translateX(-50%)}}
 .contact .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,60px);align-items:center}
-.contact h2{font-size:clamp(70px,12vw,180px);line-height:.85}
+.contact h2{font-size:clamp(52px,7vw,104px);line-height:.9}
 .contact h2 span{display:inline-block}
-.contact .tagbig{position:absolute;right:-4vw;top:-6vw;width:min(40vw,520px);opacity:.18;transform:rotate(12deg);pointer-events:none;filter:brightness(2)}
+.contact .tagbig{display:none;position:absolute;right:-4vw;top:-6vw;width:min(40vw,520px);opacity:.18;transform:rotate(12deg);pointer-events:none;filter:brightness(2)}
 .contact p{font-stretch:112%;font-size:clamp(18px,1.8vw,22px);margin:18px 0 0;max-width:34ch}
 .open{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .open span{padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.4);font-weight:700;font-size:14px}
@@ -766,6 +805,7 @@ footer img{width:56px}
 @media(max-width:820px){.contact .wrap{grid-template-columns:1fr}}
 </style>
 <section class="band contact" id="contacto">
+  <div class="cmq" aria-hidden="true">Diseño simple · Simple design · Problemas reales · Real problems · Diseño simple · Simple design · Problemas reales · Real problems ·&nbsp;</div><div class="cmq b" aria-hidden="true">Gordita Press · Helios Tower · CORAL · Harakina · Ambre · Armadura XIII · Gordita Press · Helios Tower · CORAL · Harakina · Ambre · Armadura XIII ·&nbsp;</div>
   <img class="tagbig" src="img/ly.png" alt="" aria-hidden="true">
   <div class="wrap">
     <div class="rv"><h2 class="t" id="hb"><span class="es">Hablemos</span><span class="en">Let's talk</span></h2><p class="es">¿Tienes un problema que necesita un producto simple? ¿Prácticas, proyectos o colaboraciones? Escríbeme, contesto rápido.</p><p class="en">Got a problem that needs a simple product? Internships, projects or collaborations? Write to me, I reply fast.</p>
@@ -779,6 +819,8 @@ footer img{width:56px}
 <footer><img src="img/ly-purple.png" alt="LY"><span>© 2026 Yael Romelo Portillo Rodríguez</span></footer>
 
 <script>
+function wrapWords(el){const nodes=[...el.childNodes];el.textContent='';let k=0;nodes.forEach(n=>{if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(w=>{if(/^\s+$/.test(w)){el.appendChild(document.createTextNode(w))}else if(w){const o=document.createElement('span');o.className='wd';const ii=document.createElement('i');ii.textContent=w;ii.style.transitionDelay=(k++*0.06)+'s';o.appendChild(ii);el.appendChild(o)}})}else el.appendChild(n)})}
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');sio.unobserve(e.target)}}),{threshold:.2});
 {
 const root=document.documentElement,bes=document.getElementById('bes'),ben=document.getElementById('ben');
 const setLang=l=>{root.lang=l;bes.setAttribute('aria-pressed',l==='es');ben.setAttribute('aria-pressed',l==='en');try{localStorage.setItem('ly-lang',l)}catch(e){}};
@@ -796,6 +838,20 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),5000);
 function count(el){const t=+el.dataset.count,s=performance.now();const f=n=>{const p=Math.min((n-s)/1400,1),v=Math.round(t*(1-Math.pow(1-p,3)));el.textContent='$'+v.toLocaleString('es-MX');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 window._dx=0;
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ document.querySelectorAll('.w h2, .res h2, .about h2, .idx h2, .lesson h3, .hh, .brand h3, .origin h3').forEach(h=>{const sp=h.querySelectorAll(':scope > span.es,:scope > span.en');if(sp.length)sp.forEach(wrapWords);else wrapWords(h);h.classList.add('split');sio.observe(h)});
+ document.querySelectorAll('.heroimg,.wideimg,.poster').forEach(el=>{el.classList.add('tilt');el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(900px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)'});el.addEventListener('mouseleave',()=>el.style.transform='')});
+ document.querySelectorAll('.btn,.cards a').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.12)+'px '+((e.clientY-r.top-r.height/2)*.22)+'px'});b.addEventListener('mouseleave',()=>b.style.translate='')});
+ const cur=document.getElementById('cur');addEventListener('mousemove',e=>{cur.style.opacity=1;cur.style.left=e.clientX+'px';cur.style.top=e.clientY+'px'});document.querySelectorAll('a,button,input,.sk img,.steps img').forEach(a=>{a.addEventListener('mouseenter',()=>cur.classList.add('big'));a.addEventListener('mouseleave',()=>cur.classList.remove('big'))});
+ const cv=document.getElementById('bub');if(cv){const cx=cv.getContext('2d');let W,H,B=[],mx=-999,my=-999,run=false;const rs=()=>{W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight};rs();addEventListener('resize',rs);
+  for(let i=0;i<70;i++)B.push({x:Math.random(),y:Math.random(),r:2+Math.random()*9,v:.0005+Math.random()*.0012,w:Math.random()*6.28});
+  cv.parentElement.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+  const f=()=>{if(!run)return;cx.clearRect(0,0,W,H);B.forEach(b=>{b.y-=b.v;b.w+=.02;if(b.y<-.05){b.y=1.05;b.x=Math.random()}let x=b.x*W+Math.sin(b.w)*14,y=b.y*H;const dx=x-mx,dy=y-my,d=Math.hypot(dx,dy);if(d<130&&d>0){b.x+=dx/d*.004}cx.beginPath();cx.arc(x,y,b.r,0,6.28);cx.strokeStyle='rgba(236,122,110,.45)';cx.lineWidth=1.5;cx.stroke();cx.beginPath();cx.arc(x-b.r*.35,y-b.r*.35,b.r*.25,0,6.28);cx.fillStyle='rgba(255,255,255,.35)';cx.fill()});requestAnimationFrame(f)};
+  new IntersectionObserver(es=>{const was=run;run=es[0].isIntersecting;if(run&&!was)f()}).observe(cv)}
+}
+{const v=document.getElementById('v3d'),host=location.hostname,ok=host&&!/claude\.(ai|site)|claudeusercontent|anthropic/.test(host);const load=src=>{if(!ok){v.querySelector('a').href=src;return}v.textContent='';const f=document.createElement('iframe');f.src=src;f.title='Modelo 3D Helios Tower';f.allow='fullscreen';v.appendChild(f)};
+ document.querySelectorAll('.tabs3d button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs3d button').forEach(x=>x.setAttribute('aria-selected',x===b));load(b.dataset.src)}));
+ if(ok){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){load('https://a360.co/3XTwak6');o.disconnect()}},{rootMargin:'300px'}).observe(v)}}
 {const lb=document.createElement('div');lb.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:200;display:none;place-items:center;cursor:zoom-out;padding:3vw';const li=document.createElement('img');li.style.cssText='max-width:100%;max-height:100%;border-radius:10px;background:#fff';lb.appendChild(li);document.body.appendChild(lb);lb.onclick=()=>lb.style.display='none';document.querySelectorAll('.sk img,.steps img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;lb.style.display='grid'}))}
 document.querySelectorAll('#hb span').forEach(sp=>{const t=sp.textContent;sp.textContent='';[...t].forEach((c,i)=>{const e=document.createElement('span');e.textContent=c===' '?'\u00a0':c;e.style.cssText='display:inline-block;transition:transform .4s cubic-bezier(.3,1.6,.5,1)';e.addEventListener('mouseenter',()=>{e.style.transform='translateY(-14px) rotate('+(Math.random()*16-8)+'deg)';setTimeout(()=>e.style.transform='',400)});sp.appendChild(e)})});
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -803,7 +859,6 @@ if(matchMedia('(hover: none)').matches){const ro=new IntersectionObserver(es=>es
 const prog=document.getElementById('prog'),px=[...document.querySelectorAll('[data-px]')];
 let tick=false;
 const onScroll=()=>{const h=document.documentElement;const pr=h.scrollTop/(h.scrollHeight-h.clientHeight);prog.style.setProperty('--p',(pr*100)+'%');prog.style.setProperty('--r',(Math.sin(h.scrollTop/90)*14)+'deg');prog.style.setProperty('--m',1);clearTimeout(window._mt);window._mt=setTimeout(()=>prog.style.setProperty('--m',0),220);
-const px2=pr*innerWidth;while(window._dx<px2-20){window._dx+=40+Math.random()*90;const d=document.createElement('i');d.className='drip';d.style.left=window._dx+'px';prog.appendChild(d);requestAnimationFrame(()=>requestAnimationFrame(()=>d.style.height=(6+Math.random()*26)+'px'))}
 if(!reduce)px.forEach(im=>{const r=im.parentElement.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;const k=(r.top+r.height/2-innerHeight/2)/innerHeight;im.style.transform='scale(1.12) translateY('+(k*-6)+'%)'});tick=false};
 addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});onScroll();
 document.querySelectorAll('.ba').forEach(ba=>{const inp=ba.querySelector('input'),top=ba.querySelector('.top'),bar=ba.querySelector('.bar'),kn=ba.querySelector('.knob');
