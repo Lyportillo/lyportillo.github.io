@@ -1079,7 +1079,7 @@ footer img{width:56px}
     </div>
   </div>
 </section>
-<footer><img src="img/ly-purple.webp" alt="LY"><span>© 2026 Yael Romelo Portillo Rodríguez<small class="ehint es">Psst… toca este LY 5 veces.</small><small class="ehint en">Psst… tap this LY 5 times.</small></span></footer>
+<footer><img src="img/ly-purple.webp" alt="LY"><span><span id="eggcp" style="cursor:pointer">©</span> 2026 Yael Romelo Portillo Rodríguez<small class="ehint es">Psst… este LY esconde algo. El © también.</small><small class="ehint en">Psst… this LY hides something. So does the ©.</small></span></footer>
 
 <script>
 function wrapWords(el){const nodes=[...el.childNodes];el.textContent='';let k=0;nodes.forEach(n=>{if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(w=>{if(/^\s+$/.test(w)){el.appendChild(document.createTextNode(w))}else if(w){const o=document.createElement('span');o.className='wd';const ii=document.createElement('i');ii.textContent=w;ii.style.transitionDelay=(k++*0.06)+'s';o.appendChild(ii);el.appendChild(o)}})}else el.appendChild(n)})}
@@ -1189,7 +1189,6 @@ if(vid&&!/claude\.(ai|site)|claudeusercontent|anthropic/.test(location.hostname)
 .epad .u{grid-column:2}.epad .l{grid-column:1;grid-row:2}.epad .d{grid-column:2;grid-row:2}.epad .r{grid-column:3;grid-row:2}
 @media (hover:none){.epad{display:grid}}
 .ehint{display:block;font-size:12px;color:#55555c;margin-top:6px}
-footer img{cursor:pointer}
 </style>
 <div id="egg" hidden role="dialog" aria-modal="true" aria-labelledby="eggt">
  <div class="ebox">
@@ -1251,10 +1250,10 @@ var sx,sy;cv.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;s
 cv.addEventListener('touchmove',function(e){e.preventDefault()},{passive:false});
 cv.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.max(Math.abs(dx),Math.abs(dy))<20)return;if(Math.abs(dx)>Math.abs(dy))turn(dx>0?1:-1,0);else turn(0,dy>0?1:-1)});
 document.addEventListener('visibilitychange',function(){if(document.hidden&&alive){alive=false;clearTimeout(timer);over()}});
-// triggers: tap the LY logo in the footer or the contact section 5 times, or type "ly" (not in a field)
-var taps=0,tt;function tap(){taps++;clearTimeout(tt);tt=setTimeout(function(){taps=0},1500);if(taps>=5){taps=0;open()}}
-document.querySelectorAll('footer img,.contact .tagbig').forEach(function(el){el.style.pointerEvents='auto';el.addEventListener('click',tap)});
-var buf='';addEventListener('keydown',function(e){if(opened||/input|textarea/i.test(e.target.tagName))return;buf=(buf+e.key.toLowerCase()).slice(-2);if(buf==='ly')open()});
+// triggers: tap the © in the footer 3 times, or type "snake" / "gusano"
+var taps=0,tt,cp=document.getElementById('eggcp');function tap(){taps++;clearTimeout(tt);tt=setTimeout(function(){taps=0},1500);if(taps>=3){taps=0;open()}}
+cp&&cp.addEventListener('click',tap);
+var buf='';addEventListener('keydown',function(e){if(opened||/input|textarea/i.test(e.target.tagName))return;buf=(buf+e.key.toLowerCase()).slice(-6);if(/snake$|gusano$/.test(buf)){buf='';document.body.classList.contains('paint')&&window.__paint&&window.__paint(false);open()}});
 ['bes','ben'].forEach(function(id){var b=document.getElementById(id);b&&b.addEventListener('click',function(){setTimeout(hud,0)})});
 })();
 </script>
