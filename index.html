@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("allin")},4500)</script>
 <title>LY · Yael Portillo · Diseño industrial</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +25,7 @@ html[lang=es] .en,html[lang=en] .es{display:none!important}
 .wrap{max-width:1240px;margin:0 auto}
 .t{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.95;letter-spacing:.3px;margin:0}
 .lede{font-stretch:112%;font-weight:600;font-size:clamp(19px,1.9vw,24px);line-height:1.35;margin:0}
-.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+html.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}html.js .rv.in{opacity:1;transform:none}
 :focus-visible{outline:3px solid var(--v2);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 .story>div,.facts>div,.parts>div,.r3>div,.flow>div,.l3>p,.plan>div,.sk2>div,.aw li,.tl li{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -90,6 +91,11 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
  .tap{transition:transform .15s}
  .tap:active{transform:scale(.97)}
 }
+html.allin .rv,html.allin .story>div,html.allin .facts>div,html.allin .parts>div,html.allin .r3>div,html.allin .flow>div,html.allin .l3>p,html.allin .sk2>div,html.allin .aw li,html.allin .tl li{opacity:1!important;transform:none!important}
+html.allin .grid figure.rv{clip-path:none!important}
+html.allin .wd>i{opacity:1!important;transform:none!important}
+section{contain:paint}
+section.off *,section.off::before,section.off::after,.off::before,.off::after{animation-play-state:paused!important}
 </style>
 </head>
 <body>
@@ -119,7 +125,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
 <div id="cur" aria-hidden="true"></div>
 <canvas id="paintc" aria-hidden="true"></canvas>
 <div id="toast" role="status" aria-live="polite"></div>
-<div id="prog" aria-hidden="true"><div class="paint"><div class="line"></div><div class="drips"></div></div><div class="mist"></div><img class="can" src="img/ly-purple.png" alt=""></div>
+<div id="prog" aria-hidden="true"><div class="paint"><div class="line"></div><div class="drips"></div></div><div class="mist"></div><img loading="lazy" decoding="async" class="can" src="img/ly-purple.png" alt=""></div>
 <header class="nav">
   <a class="logo" href="#top" aria-label="LY, inicio"><img src="img/ly-purple.png" alt="LY"></a>
   <nav id="nv">
@@ -316,7 +322,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
         <p class="lede"><span class="es">El utensilio que llevó una tradición mexicana a un catálogo nacional.</span><span class="en">The tool that took a Mexican tradition into a national catalog.</span></p>
         <span class="chip">★ <span class="es">Diseñador Destacado · en producción</span><span class="en">Outstanding Designer · in production</span></span>
       </div>
-      <div class="heroimg rv"><img data-px src="img/gp-kitchen.jpg" alt="Moldes Gordita Press en una cocina mexicana con comal y gorditas"></div>
+      <div class="heroimg rv"><img loading="lazy" decoding="async" data-px src="img/gp-kitchen.jpg" alt="Moldes Gordita Press en una cocina mexicana con comal y gorditas"></div>
     </div>
     <div class="story">
       <div class="rv"><h3><span class="es">Una tradición con tres problemas</span><span class="en">A tradition with three problems</span></h3><p class="es">Hacer gorditas es un ritual de las fiestas patrias, pero también un proceso lleno de fricción: la masa recién cocida quema los dedos, cada pieza sale de distinto tamaño y abrirla con cuchillo es lento e inseguro. Betterware nos retó a mejorar la preparación de un platillo de las fiestas patrias, y elegimos uno que todos conocen y nadie había rediseñado.</p><p class="en">Making gorditas is a ritual of Mexico's national holidays, and a process full of friction: fresh dough burns fingers, every piece comes out a different size, and slicing it with a knife is slow and unsafe. Betterware challenged us to improve a holiday dish; we chose one everybody knows and nobody had redesigned.</p></div>
@@ -336,17 +342,17 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
     </div>
     <div class="lesson rv"><h3><span class="es">Lo que cambió entre el primer y el último prototipo</span><span class="en">What changed between the first and last prototype</span></h3><div class="l3"><p class="es"><b>Adiós al mango.</b> En las pruebas, el mango estorbaba al voltear la gordita en el comal. Quitarlo hizo la pieza más compacta, más barata de inyectar y más fácil de guardar.</p><p class="en"><b>No more handle.</b> In testing, the handle got in the way when flipping the gordita on the griddle. Removing it made the part more compact, cheaper to mold and easier to store.</p><p class="es"><b>Un borde que sostiene.</b> El primer anillo era plano y la masa se escapaba. El borde curvo da agarre a los dedos y aísla del calor.</p><p class="en"><b>A rim that holds.</b> The first ring was flat and the dough slipped out. The curved rim gives fingers grip and insulates from heat.</p><p class="es"><b>Una ranura para el cuchillo.</b> Abrir la gordita era el paso más peligroso. La ranura guía el corte siempre a la misma profundidad.</p><p class="en"><b>A slot for the knife.</b> Opening the gordita was the riskiest step. The slot guides the cut to the same depth every time.</p></div></div>
     <div class="ba rv" id="ba">
-      <img src="img/gp-ba1.jpg" alt="Primer prototipo ámbar">
-      <img class="top" src="img/gp-ba2.jpg" alt="Prototipo final verde con ranura">
+      <img loading="lazy" decoding="async" src="img/gp-ba1.jpg" alt="Primer prototipo ámbar">
+      <img loading="lazy" decoding="async" class="top" src="img/gp-ba2.jpg" alt="Prototipo final verde con ranura">
       <div class="bar"></div><div class="knob" aria-hidden="true">⇆</div>
       <span class="lab" style="left:14px"><span class="es">Primer prototipo</span><span class="en">First prototype</span></span>
       <span class="lab" style="right:14px"><span class="es">Prototipo final</span><span class="en">Final prototype</span></span>
       <input type="range" min="0" max="100" value="50" aria-label="Comparar prototipos">
     </div>
     <div class="grid">
-      <figure class="rv" style="grid-column:span 7;height:440px;background:#eef6e3"><img src="img/gp-studio.jpg" alt="Render de estudio del molde Gordita Press"><figcaption><span class="es">Render final</span><span class="en">Final render</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 5;height:440px"><img src="img/gp-r4.jpg" alt="Molde visto de frente"><figcaption><span class="es">Ranura de corte</span><span class="en">Cutting slot</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 12;height:380px"><img src="img/gp-trio3.jpg" alt="Tres moldes alineados"></figure>
+      <figure class="rv" style="grid-column:span 7;height:440px;background:#eef6e3"><img loading="lazy" decoding="async" src="img/gp-studio.jpg" alt="Render de estudio del molde Gordita Press"><figcaption><span class="es">Render final</span><span class="en">Final render</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 5;height:440px"><img loading="lazy" decoding="async" src="img/gp-r4.jpg" alt="Molde visto de frente"><figcaption><span class="es">Ranura de corte</span><span class="en">Cutting slot</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 12;height:380px"><img loading="lazy" decoding="async" src="img/gp-trio3.jpg" alt="Tres moldes alineados"></figure>
     </div>
     <div class="facts rv">
       <div><h4 class="es">Mi rol</h4><h4 class="en">My role</h4><p class="es">Capitán del equipo. Propuse la idea, hice los bocetos, modelé el molde completo en 3D y dos de los renders, organicé las pruebas en cocina y defendí la propuesta frente a los jueces de Betterware. Aprendí a liderar un producto pensado para fabricarse, no solo para presentarse.</p><p class="en">Team captain. I proposed the idea, sketched it, modeled the whole mold in 3D and two of the renders, organized kitchen tests and defended the proposal before Betterware judges. I learned to lead a product meant to be manufactured, not just presented.</p></div>
@@ -410,7 +416,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
         <p class="lede"><span class="es">El sol ahora es una herramienta: luz para la obra con la misma batería del taladro.</span><span class="en">The sun is now a tool: site lighting on the same battery as your drill.</span></p>
         <span class="chip"><span class="es">Socio formador: Stanley Black &amp; Decker</span><span class="en">Industry partner: Stanley Black &amp; Decker</span></span>
       </div>
-      <div class="heroimg rv"><img data-px src="img/he-night2.jpg" alt="Torre Helios iluminando una obra de noche"></div>
+      <div class="heroimg rv"><img loading="lazy" decoding="async" data-px src="img/he-night2.jpg" alt="Torre Helios iluminando una obra de noche"></div>
     </div>
     <div class="story">
       <div class="rv"><h3><span class="es">El reto</span><span class="en">The brief</span></h3><p class="es">Stanley Black &amp; Decker pidió un producto para construcción que ampliara su catálogo sin repetir lo que ya ofrece. Analizamos la marca (su estrategia de portafolio y su ruta de innovación), entrevistamos a trabajadores de obra e hicimos un benchmark contra la competencia.</p><p class="en">Stanley Black &amp; Decker asked for a construction product that would expand its catalog without duplicating it. We analyzed the brand's portfolio strategy and innovation roadmap, interviewed construction workers and benchmarked competitors.</p></div>
@@ -424,14 +430,14 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
       <figure><img src="img/he-sk-color.jpg" alt="Escenarios de uso a color" loading="lazy"><figcaption class="es">Escenarios de uso en obra</figcaption><figcaption class="en">Use scenarios on site</figcaption></figure>
     </div>
     <div class="grid">
-      <figure class="rv" style="grid-column:span 3;height:400px"><img src="img/he-cart.jpg" alt="Carrito cerrado"><figcaption><span class="es">Cerrado</span><span class="en">Closed</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px"><img src="img/he-mast.jpg" alt="Mástil extendido"><figcaption><span class="es">Mástil arriba</span><span class="en">Mast up</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px"><img src="img/he-open.jpg" alt="Paneles abiertos"><figcaption><span class="es">Paneles abiertos</span><span class="en">Panels open</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:400px"><img src="img/he-top.jpg" alt="Vista superior con controles"><figcaption><span class="es">Controles y baterías</span><span class="en">Controls and batteries</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-cart.jpg" alt="Carrito cerrado"><figcaption><span class="es">Cerrado</span><span class="en">Closed</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-mast.jpg" alt="Mástil extendido"><figcaption><span class="es">Mástil arriba</span><span class="en">Mast up</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-open.jpg" alt="Paneles abiertos"><figcaption><span class="es">Paneles abiertos</span><span class="en">Panels open</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:400px"><img loading="lazy" decoding="async" src="img/he-top.jpg" alt="Vista superior con controles"><figcaption><span class="es">Controles y baterías</span><span class="en">Controls and batteries</span></figcaption></figure>
     </div>
-    <figure class="wideimg rv"><img src="img/he-scene.jpg" alt="Torre Helios iluminando a dos trabajadores que revisan planos en obra"><figcaption class="es">Una sola batería, toda la noche de trabajo: el escenario para el que se diseñó Helios.</figcaption><figcaption class="en">One battery, a full night shift: the scenario Helios was designed for.</figcaption></figure>
+    <figure class="wideimg rv"><img loading="lazy" decoding="async" src="img/he-scene.jpg" alt="Torre Helios iluminando a dos trabajadores que revisan planos en obra"><figcaption class="es">Una sola batería, toda la noche de trabajo: el escenario para el que se diseñó Helios.</figcaption><figcaption class="en">One battery, a full night shift: the scenario Helios was designed for.</figcaption></figure>
     <div class="media rv">
-      <div class="vid" id="vid" data-yt="D_qbZvlJKpk"><a class="poster" href="https://youtu.be/D_qbZvlJKpk"><img src="img/he-scene.jpg" alt="Ver video del producto"><span class="play" aria-hidden="true"></span></a></div>
+      <div class="vid" id="vid" data-yt="D_qbZvlJKpk"><a class="poster" href="https://youtu.be/D_qbZvlJKpk"><img loading="lazy" decoding="async" src="img/he-scene.jpg" alt="Ver video del producto"><span class="play" aria-hidden="true"></span></a></div>
       <div class="m3d">
         <h3><span class="es">Explora el modelo 3D</span><span class="en">Explore the 3D model</span></h3>
         <p class="es">Gíralo, ábrelo y recórrelo aquí mismo.</p><p class="en">Rotate, open and explore it right here.</p>
@@ -503,7 +509,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
         <p class="lede"><span class="es">Diseñado para proteger. Hecho para vivir.</span><span class="en">Designed to protect. Made to live.</span></p>
         <span class="chip">★ <span class="es">Proyecto Favorito · Inventarium 2026</span><span class="en">Favorite Project · Inventarium 2026</span></span>
       </div>
-      <div class="heroimg rv"><img data-px src="img/co-red.jpg" alt="CORAL abierto con insulina y jeringas sobre una mesa"></div>
+      <div class="heroimg rv"><img loading="lazy" decoding="async" data-px src="img/co-red.jpg" alt="CORAL abierto con insulina y jeringas sobre una mesa"></div>
     </div>
     <div class="story">
       <div class="rv"><h3><span class="es">El problema</span><span class="en">The problem</span></h3><p class="es">Las personas con diabetes cargan insulina e insumos todos los días. Los estuches actuales parecen botiquines de hospital: exponen su condición, mezclan viales y jeringas sin orden y obligan a elegir entre lo clínico y lo costoso.</p><p class="en">People with diabetes carry insulin and supplies every day. Today's cases look like hospital kits: they expose the condition, jumble vials and syringes, and force a choice between clinical and expensive.</p></div>
@@ -512,18 +518,18 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
     </div>
     <div class="origin">
       <div class="rv"><h3><span class="es">El origen: mi propuesta individual</span><span class="en">The origin: my individual proposal</span></h3><p class="es">El equipo partió de cuatro conceptos. El mío fue una estación de organización fija con compartimentos modulares y tapas abatibles, que modelé y validé con usuarios. La validación reveló la clave: la vida del usuario es móvil. Con eso dirigí la síntesis de dos conceptos del equipo, la estética de uno y la funcionalidad del otro, en una sola solución portátil.</p><p class="en">The team started from four concepts. Mine was a fixed organizing station with modular compartments and flip lids, which I modeled and validated with users. Validation revealed the key: the user's life is mobile. I then led the synthesis of two team concepts, one's aesthetics and the other's function, into a single portable product.</p></div>
-      <div class="imgs rv"><img src="img/co-ind1.jpg" alt="Compartimentos modulares abiertos"><img src="img/co-ind3.jpg" alt="Vista explosionada de compartimentos"><img src="img/co-ind4.jpg" alt="Variantes de material"><img src="img/co-ind2.jpg" alt="Compartimento individual"></div>
+      <div class="imgs rv"><img loading="lazy" decoding="async" src="img/co-ind1.jpg" alt="Compartimentos modulares abiertos"><img loading="lazy" decoding="async" src="img/co-ind3.jpg" alt="Vista explosionada de compartimentos"><img loading="lazy" decoding="async" src="img/co-ind4.jpg" alt="Variantes de material"><img loading="lazy" decoding="async" src="img/co-ind2.jpg" alt="Compartimento individual"></div>
     </div>
     <div class="grid">
-      <figure class="rv soft" style="grid-column:span 5;height:560px;background:#1b2440"><img src="img/co-explode1.jpg" style="object-fit:contain" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 7;height:560px"><img src="img/co-box.jpg" alt="CORAL azul saliendo de su empaque"><figcaption><span class="es">Prototipo y empaque</span><span class="en">Prototype and packaging</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-office.jpg" alt="Uso en la oficina"><figcaption><span class="es">En la oficina</span><span class="en">At the office</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-vial.jpg" alt="Vial de insulina en su soporte"><figcaption><span class="es">Insulina protegida</span><span class="en">Protected insulin</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-kit.jpg" alt="Insumos organizados"><figcaption><span class="es">Todo en su lugar</span><span class="en">Everything in place</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 3;height:420px"><img src="img/co-car.jpg" alt="Uso en el auto"><figcaption><span class="es">En el camino</span><span class="en">On the road</span></figcaption></figure>
-      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img src="img/co-b1.jpg" alt="Campaña Living Coral"><figcaption>Living Coral</figcaption></figure>
-      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img src="img/co-b2.jpg" alt="Campaña Botanic"><figcaption>Botanic</figcaption></figure>
-      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img src="img/co-b3.jpg" alt="Campaña Ocean Wave"><figcaption>Ocean Wave</figcaption></figure>
+      <figure class="rv soft" style="grid-column:span 5;height:560px;background:#1b2440"><img loading="lazy" decoding="async" src="img/co-explode1.jpg" style="object-fit:contain" alt="Vista explosionada con insulina"><figcaption><span class="es">Interior modular</span><span class="en">Modular interior</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 7;height:560px"><img loading="lazy" decoding="async" src="img/co-box.jpg" alt="CORAL azul saliendo de su empaque"><figcaption><span class="es">Prototipo y empaque</span><span class="en">Prototype and packaging</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-office.jpg" alt="Uso en la oficina"><figcaption><span class="es">En la oficina</span><span class="en">At the office</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-vial.jpg" alt="Vial de insulina en su soporte"><figcaption><span class="es">Insulina protegida</span><span class="en">Protected insulin</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-kit.jpg" alt="Insumos organizados"><figcaption><span class="es">Todo en su lugar</span><span class="en">Everything in place</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 3;height:420px"><img loading="lazy" decoding="async" src="img/co-car.jpg" alt="Uso en el auto"><figcaption><span class="es">En el camino</span><span class="en">On the road</span></figcaption></figure>
+      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/co-b1.jpg" alt="Campaña Living Coral"><figcaption>Living Coral</figcaption></figure>
+      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/co-b2.jpg" alt="Campaña Botanic"><figcaption>Botanic</figcaption></figure>
+      <figure class="rv poster" style="grid-column:span 4;height:auto;aspect-ratio:4/5"><img loading="lazy" decoding="async" src="img/co-b3.jpg" alt="Campaña Ocean Wave"><figcaption>Ocean Wave</figcaption></figure>
     </div>
     <div class="stats rv"><div><b>4</b><span class="es">conceptos iniciales</span><span class="en">initial concepts</span></div><div><b>3</b><span class="es">prototipos impresos en 3D</span><span class="en">3D-printed prototypes</span></div><div><b>3</b><span class="es">colores de marca</span><span class="en">brand colors</span></div><div><b>1</b><span class="es">Proyecto Favorito en Inventarium</span><span class="en">Favorite Project at Inventarium</span></div></div>
     <div class="use rv"><h3><span class="es">Un día con CORAL</span><span class="en">A day with CORAL</span></h3>
@@ -601,7 +607,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
         <p class="lede"><span class="es">Un embarcadero que sigue al agua, para que la pesca no se detenga.</span><span class="en">A dock that follows the water, so fishing never stops.</span></p>
         <span class="chip">★ <span class="es">Reconocimiento · Fundación Biósfera de Álica 2025</span><span class="en">Recognition · Biósfera de Álica Foundation 2025</span></span>
       </div>
-      <div class="heroimg rv"><img data-px src="img/hk-aerial2.jpg" alt="Render del embarcadero Harakina con visitantes y una lancha"></div>
+      <div class="heroimg rv"><img loading="lazy" decoding="async" data-px src="img/hk-aerial2.jpg" alt="Render del embarcadero Harakina con visitantes y una lancha"></div>
     </div>
     <div class="story">
       <div class="rv"><h3><span class="es">El reto</span><span class="en">The brief</span></h3><p class="es">La Fundación Biósfera de Álica nos pidió un embarcadero para la Presa de Aguamilpa, donde el nivel del agua sube y baja durante el año. Una estructura fija queda inútil en temporada seca, y la comunidad necesitaba pescar y recibir visitantes todo el año.</p><p class="en">The Biósfera de Álica Foundation asked for a dock at the Aguamilpa Dam, where the water level rises and falls through the year. A fixed structure is useless in the dry season, and the community needed to fish and welcome visitors year-round.</p></div>
@@ -609,11 +615,11 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
       <div class="rv"><h3><span class="es">La solución</span><span class="en">The solution</span></h3><p class="es">Un muelle modular sobre pontones rellenos de espuma, resistentes a fracturas, que flota y se adapta al nivel del agua. Los módulos se combinan en distintas formas, con sombra, abordaje de lanchas y zonas para pesca recreativa, paseos y tours locales.</p><p class="en">A modular dock on foam-filled, fracture-resistant pontoons that floats with the water level. Modules combine into different layouts with shade, boat boarding and areas for recreational fishing, rides and local tours.</p></div>
     </div>
   </div>
-  <div class="pano"><img data-px src="img/hk-sunset2.jpg" alt="Harakina al atardecer con visitantes y las montañas de Nayarit"><p class="es">Simple, durable y de bajo mantenimiento: diseñado para la gente que lo va a usar.</p><p class="en">Simple, durable and low-maintenance: designed for the people who will use it.</p></div>
+  <div class="pano"><img loading="lazy" decoding="async" data-px src="img/hk-sunset2.jpg" alt="Harakina al atardecer con visitantes y las montañas de Nayarit"><p class="es">Simple, durable y de bajo mantenimiento: diseñado para la gente que lo va a usar.</p><p class="en">Simple, durable and low-maintenance: designed for the people who will use it.</p></div>
   <div class="wrap">
     <div class="grid">
-      <figure class="rv" style="grid-column:span 8;height:420px"><img src="img/hk-boat.jpg" alt="Lancha atracada en Harakina"><figcaption><span class="es">Abordaje de lanchas</span><span class="en">Boat boarding</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:420px;background:#fff"><img src="img/hk-logo.jpg" alt="Logotipo de Harakina" style="object-fit:contain;padding:28px"><figcaption><span class="es">Identidad</span><span class="en">Identity</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 8;height:420px"><img loading="lazy" decoding="async" src="img/hk-boat.jpg" alt="Lancha atracada en Harakina"><figcaption><span class="es">Abordaje de lanchas</span><span class="en">Boat boarding</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 4;height:420px;background:#fff"><img loading="lazy" decoding="async" src="img/hk-logo.jpg" alt="Logotipo de Harakina" style="object-fit:contain;padding:28px"><figcaption><span class="es">Identidad</span><span class="en">Identity</span></figcaption></figure>
     </div>
     <div class="anat rv">
       <h3 class="hh"><span class="es">Cómo funciona el muelle</span><span class="en">How the dock works</span></h3>
@@ -688,7 +694,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
         <p class="es" style="margin:0;max-width:52ch">Con la marca de cerámica Cocore diseñamos una familia de piezas: aceiteras de distinto tamaño y la base que las reúne. Un proyecto de material: entender cómo se comporta la cerámica, cómo funciona un molde de yeso y cómo se diseña para el vaciado.</p>
         <p class="en" style="margin:0;max-width:52ch">With ceramics brand Cocore we designed a family of pieces: oil cruets of different sizes and the base that holds them. A materials project: how ceramic behaves, how plaster molds work and how to design for slip casting.</p>
       </div>
-      <div class="heroimg rv"><img data-px src="img/am-hero2.jpg" alt="Aceitera Ambre en una cocina con pan y aceite de oliva"></div>
+      <div class="heroimg rv"><img loading="lazy" decoding="async" data-px src="img/am-hero2.jpg" alt="Aceitera Ambre en una cocina con pan y aceite de oliva"></div>
     </div>
     <div class="story" style="margin-top:clamp(36px,5vw,56px)">
       <div class="rv"><h3><span class="es">La pregunta</span><span class="en">The question</span></h3><p class="es">¿Cómo se ve una aceitera que se queda en la mesa todo el día y no en la alacena? Investigamos cómo se sirve el aceite en casa y cómo lo agarra la mano para que no gotee.</p><p class="en">What does an oil cruet look like if it stays on the table all day, not in the cupboard? We studied how oil is served at home and how hands hold it without dripping.</p></div>
@@ -703,9 +709,9 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
       <div><b class="es">Molde de yeso</b><b class="en">Plaster mold</b><span class="es">Listo para el vaciado.</span><span class="en">Ready for slip casting.</span></div>
     </div>
     <div class="grid">
-      <figure class="rv" style="grid-column:span 5;height:520px"><img src="img/am-kitchen.jpg" alt="Aceitera Ambre en la cocina"><figcaption><span class="es">En la mesa</span><span class="en">On the table</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 7;height:520px;background:#2b2b2b"><img src="img/am-magna.jpg" alt="Ambre Magna"><figcaption>Ambre Magna</figcaption></figure>
-      <figure class="rv" style="grid-column:span 12;height:520px"><img src="img/am-table.jpg" alt="Colección Ambre Onix en una mesa"><figcaption><span class="es">Colección Onix: aceiteras y base</span><span class="en">Onix collection: cruets and base</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 5;height:520px"><img loading="lazy" decoding="async" src="img/am-kitchen.jpg" alt="Aceitera Ambre en la cocina"><figcaption><span class="es">En la mesa</span><span class="en">On the table</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 7;height:520px;background:#2b2b2b"><img loading="lazy" decoding="async" src="img/am-magna.jpg" alt="Ambre Magna"><figcaption>Ambre Magna</figcaption></figure>
+      <figure class="rv" style="grid-column:span 12;height:520px"><img loading="lazy" decoding="async" src="img/am-table.jpg" alt="Colección Ambre Onix en una mesa"><figcaption><span class="es">Colección Onix: aceiteras y base</span><span class="en">Onix collection: cruets and base</span></figcaption></figure>
     </div>
     <div class="facts rv">
       <div><h4 class="es">Mi rol</h4><h4 class="en">My role</h4><p class="es">Investigué cómo se usa y se sirve el aceite en casa, modelé dos de las tres propuestas, hice los renders de la familia y trabajé el acabado del modelo maestro para el molde de yeso. El molde final nunca se entregó, pero el proceso me enseñó a diseñar pensando en un material real.</p><p class="en">I researched how oil is used and served at home, modeled two of the three proposals, made the family renders and finished the master model for the plaster mold. The final mold was never delivered, but the process taught me to design around a real material.</p></div>
@@ -748,8 +754,8 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
         <p class="sins" aria-label="Inscripción">AVARITIA IRA ACIDIA INVIDIA SUPERBIA LUXURIA GULA</p>
       </div>
       <div class="ba rv" id="ba2">
-        <img src="img/ar-white.jpg" alt="Armadura XIII en blanco, lista para imprimir">
-        <img class="top" src="img/ar-color2.jpg" alt="Armadura XIII con acabado de plata y oro">
+        <img loading="lazy" decoding="async" src="img/ar-white.jpg" alt="Armadura XIII en blanco, lista para imprimir">
+        <img loading="lazy" decoding="async" class="top" src="img/ar-color2.jpg" alt="Armadura XIII con acabado de plata y oro">
         <div class="bar"></div><div class="knob" aria-hidden="true">⇆</div>
         <span class="lab" style="left:14px"><span class="es">Impresión 3D</span><span class="en">3D print</span></span>
         <span class="lab" style="right:14px"><span class="es">Acabado final</span><span class="en">Finished</span></span>
@@ -757,10 +763,10 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
       </div>
     </div>
     <div class="grid">
-      <figure class="rv" style="grid-column:span 12;height:620px"><img src="img/ar-studio.jpg" alt="Armadura XIII exhibida en un estudio" style="object-position:center 35%"><figcaption><span class="es">En exhibición</span><span class="en">On display</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:460px"><img src="img/ar-top.jpg" alt="Detalle de la hombrera desde arriba"><figcaption><span class="es">Hombrera labrada</span><span class="en">Engraved pauldron</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:460px"><img src="img/ar-back.jpg" alt="Espalda con malla de escamas"><figcaption><span class="es">Malla de escamas</span><span class="en">Scale mail</span></figcaption></figure>
-      <figure class="rv" style="grid-column:span 4;height:460px"><img src="img/ar-colorside.jpg" alt="Vista lateral a color"><figcaption><span class="es">Plata, oro y piel</span><span class="en">Silver, gold and skin</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 12;height:620px"><img loading="lazy" decoding="async" src="img/ar-studio.jpg" alt="Armadura XIII exhibida en un estudio" style="object-position:center 35%"><figcaption><span class="es">En exhibición</span><span class="en">On display</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 4;height:460px"><img loading="lazy" decoding="async" src="img/ar-top.jpg" alt="Detalle de la hombrera desde arriba"><figcaption><span class="es">Hombrera labrada</span><span class="en">Engraved pauldron</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 4;height:460px"><img loading="lazy" decoding="async" src="img/ar-back.jpg" alt="Espalda con malla de escamas"><figcaption><span class="es">Malla de escamas</span><span class="en">Scale mail</span></figcaption></figure>
+      <figure class="rv" style="grid-column:span 4;height:460px"><img loading="lazy" decoding="async" src="img/ar-colorside.jpg" alt="Vista lateral a color"><figcaption><span class="es">Plata, oro y piel</span><span class="en">Silver, gold and skin</span></figcaption></figure>
     </div>
     <div class="facts rv">
       <div><h4 class="es">Por qué lo hice</h4><h4 class="en">Why I made it</h4><p class="es">Para llevar mi modelado a un nivel de detalle orgánico que mis proyectos funcionales no piden.</p><p class="en">To push my modeling into organic detail that my functional projects don't call for.</p></div>
@@ -846,7 +852,7 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
 </style>
 <section class="band about" id="sobre">
   <div class="wrap ab">
-    <div class="phwrap rv"><div class="photo"><img src="img/me4.jpg" alt="Retrato de Yael en tonos morados"></div><img class="phtag" src="img/ly-purple.png" alt=""></div>
+    <div class="phwrap rv"><div class="photo"><img loading="lazy" decoding="async" src="img/me4.jpg" alt="Retrato de Yael en tonos morados"></div><img loading="lazy" decoding="async" class="phtag" src="img/ly-purple.png" alt=""></div>
     <div class="rv">
       <h2 class="t"><span class="es">Sobre mí</span><span class="en">About</span></h2>
       <p class="big es">De niño pasaba las tardes en el taller de mi abuelo desarmando aparatos solo para ver cómo funcionaban. Hoy sigo haciendo lo mismo, pero al revés: entiendo las piezas para crear nuevas.</p>
@@ -901,7 +907,7 @@ footer img{width:56px}
 </style>
 <section class="band contact" id="contacto">
   <div class="cmq" aria-hidden="true">Diseño simple · Simple design · Problemas reales · Real problems · Diseño simple · Simple design · Problemas reales · Real problems ·&nbsp;</div><div class="cmq b" aria-hidden="true">Gordita Press · Helios Tower · CORAL · Harakina · Ambre · Armadura XIII · Gordita Press · Helios Tower · CORAL · Harakina · Ambre · Armadura XIII ·&nbsp;</div>
-  <img class="tagbig" src="img/ly.png" alt="" aria-hidden="true">
+  <img loading="lazy" decoding="async" class="tagbig" src="img/ly.png" alt="" aria-hidden="true">
   <div class="wrap">
     <div class="rv"><h2 class="t" id="hb"><span class="es">Hablemos</span><span class="en">Let's talk</span></h2><p class="es">¿Tienes un problema que necesita un producto simple? ¿Prácticas, proyectos o colaboraciones? Escríbeme, contesto rápido.</p><p class="en">Got a problem that needs a simple product? Internships, projects or collaborations? Write to me, I reply fast.</p>
       <div class="open"><span class="es">Prácticas profesionales</span><span class="en">Internships</span><span class="es">Proyectos freelance</span><span class="en">Freelance projects</span><span class="es">Impresión 3D</span><span class="en">3D printing</span><span class="es">Colaboraciones</span><span class="en">Collaborations</span></div></div>
@@ -933,9 +939,24 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),5000);
 function count(el){const t=+el.dataset.count,s=performance.now();const f=n=>{const p=Math.min((n-s)/1400,1),v=Math.round(t*(1-Math.pow(1-p,3)));el.textContent='$'+v.toLocaleString('es-MX');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 window._dx=0;
+{const po=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)),{rootMargin:'100px'});document.querySelectorAll('section,.awards').forEach(x=>po.observe(x))}
 document.querySelectorAll('.grid figure,.cards a,.row,.btn,.stats>div,.use li,.parts>div').forEach(e=>e.classList.add('tap'));
 {const lg=document.querySelector('.nav .logo');let lt;if(lg){lg.addEventListener('touchstart',()=>{lt=setTimeout(()=>{window.__paint&&window.__paint(true)},800)},{passive:true});['touchend','touchmove'].forEach(ev=>lg.addEventListener(ev,()=>clearTimeout(lt),{passive:true}))}}
-{const h=document.querySelector('.hi h1');if(h){let busy=false;h.style.cursor='pointer';h.addEventListener('click',()=>{if(busy)return;busy=true;const sp=[...h.querySelectorAll('i')];const orig=sp.map(x=>x.textContent);const steps=[['LEAY','OLLITROP'],['L Y','· · ·'],['LY','✦']];let k=0;const iv=setInterval(()=>{sp.forEach((x,j)=>x.textContent=steps[k][j]);k++;if(k===steps.length){clearInterval(iv);const T=document.getElementById('toast');T.textContent=document.documentElement.lang==='en'?'My name backwards, no vowels = LY':'Mi nombre al revés y sin vocales = LY';T.classList.add('on');setTimeout(()=>{T.classList.remove('on');sp.forEach((x,j)=>x.textContent=orig[j]);busy=false},2600)}},450)})}}
+{const h=document.querySelector('.hi h1');if(h){let busy=false;h.style.cursor='pointer';
+ const [l1,l2]=h.querySelectorAll('i');const txt=l1.textContent;l1.textContent='';
+ const L=[...txt].map(c=>{const e=document.createElement('b');e.textContent=c;e.style.cssText='display:inline-block;font-weight:inherit;transition:transform .7s cubic-bezier(.65,0,.2,1),opacity .45s,max-width .55s cubic-bezier(.65,0,.2,1),color .5s;overflow:hidden;vertical-align:top';l1.appendChild(e);return e});
+ l2.parentElement.style.transition='max-height .6s cubic-bezier(.65,0,.2,1),opacity .4s';
+ h.addEventListener('click',()=>{if(busy)return;busy=true;
+  L.forEach(e=>e.style.maxWidth=e.offsetWidth+'px');l2.parentElement.style.maxHeight=l2.parentElement.offsetHeight+'px';
+  requestAnimationFrame(()=>{
+   const keep=L.filter(e=>/[yl]/i.test(e.textContent));
+   L.forEach(e=>{if(!keep.includes(e)){e.style.maxWidth='0px';e.style.opacity='0'}});
+   l2.parentElement.style.maxHeight='0px';l2.parentElement.style.opacity='0';
+   setTimeout(()=>{const [Y,Lb]=keep;if(Y&&Lb){const d=Y.getBoundingClientRect().left-Lb.getBoundingClientRect().left;Lb.style.transform='translateX('+d+'px)';Y.style.transform='translateX('+Lb.offsetWidth+'px)';Y.style.color=Lb.style.color='#a78bfa'}
+    const T=document.getElementById('toast');T.textContent=document.documentElement.lang==='en'?'My name backwards, no vowels = LY':'Mi nombre al revés y sin vocales = LY';T.classList.add('on');
+    setTimeout(()=>{T.classList.remove('on');L.forEach(e=>{e.style.transform='';e.style.color='';e.style.opacity='';});
+     setTimeout(()=>{L.forEach(e=>e.style.maxWidth=e.scrollWidth+'px');l2.parentElement.style.maxHeight='3em';l2.parentElement.style.opacity='';
+      setTimeout(()=>{L.forEach(e=>e.style.maxWidth='');l2.parentElement.style.maxHeight='';busy=false},650)},500)},2600)},600)})})}}
 {const T=document.getElementById('toast');let tt;const toast=(es,en)=>{T.textContent=document.documentElement.lang==='en'?en:es;T.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>T.classList.remove('on'),3200)};
  // spray paint mode
  const C=document.getElementById('paintc'),X=C.getContext('2d');let on=false,down=false,hue=262;const fit=()=>{C.width=innerWidth;C.height=innerHeight};fit();addEventListener('resize',fit);
@@ -981,7 +1002,7 @@ addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(onScrol
 document.querySelectorAll('.ba').forEach(ba=>{const inp=ba.querySelector('input'),top=ba.querySelector('.top'),bar=ba.querySelector('.bar'),kn=ba.querySelector('.knob');
 const set=v=>{top.style.clipPath='inset(0 0 0 '+v+'%)';bar.style.left=v+'%';kn.style.left=v+'%'};inp.addEventListener('input',()=>set(inp.value));});
 const vid=document.getElementById('vid');
-if(vid&&!/claude\.(ai|site)|claudeusercontent|anthropic/.test(location.hostname)){vid.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+vid.dataset.yt+'" title="Video Helios Tower" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>'}
+if(vid&&!/claude\.(ai|site)|claudeusercontent|anthropic/.test(location.hostname)){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();vid.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+vid.dataset.yt+'" title="Video Helios Tower" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe>'}},{rootMargin:'400px'}).observe(vid)}
 }
 </script>
 </body>
