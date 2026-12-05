@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>document.documentElement.classList.add("js");setTimeout(function(){document.documentElement.classList.add("allin")},4500)</script>
+<script>document.documentElement.classList.add("js");if(matchMedia("(max-width:900px),(hover:none)").matches)document.documentElement.classList.add("lite");setTimeout(function(){document.documentElement.classList.add("allin")},4500)</script>
 <title>LY · Yael Portillo · Diseño industrial</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,8 +94,19 @@ body.paint{cursor:crosshair;touch-action:none;overflow:hidden}
 html.allin .rv,html.allin .story>div,html.allin .facts>div,html.allin .parts>div,html.allin .r3>div,html.allin .flow>div,html.allin .l3>p,html.allin .sk2>div,html.allin .aw li,html.allin .tl li{opacity:1!important;transform:none!important}
 html.allin .grid figure.rv{clip-path:none!important}
 html.allin .wd>i{opacity:1!important;transform:none!important}
-section{contain:paint}
-section.off *,section.off::before,section.off::after,.off::before,.off::after{animation-play-state:paused!important}
+/* LITE: phones/tablets get a light, stable version */
+html.lite .hero::before,html.lite .hero::after,html.lite .awards::before,html.lite .awards::after,html.lite .idx::before,html.lite #gordita::before,html.lite #helios::after,html.lite #helios .heroimg::after,html.lite #harakina::before,html.lite #harakina::after,html.lite #harakina .wrap::before,html.lite #ambre::before,html.lite #armadura::before,html.lite #coral::before,html.lite #coral::after,html.lite .about::before,html.lite .about::after,html.lite .res::before,html.lite .contact .cmq,html.lite #helios::before{display:none!important;animation:none!important}
+html.lite #bub,html.lite #net,html.lite .reef,html.lite #cur{display:none!important}
+html.lite .nav{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(20,20,22,.97)}
+html.lite .grid figure.rv{clip-path:none!important}
+html.lite .rv{transition-duration:.5s}
+html.lite #prog .drips{animation:none}
+html.lite .rail{animation-duration:90s}
+html.lite #harakina{background:linear-gradient(180deg,#062f3c,#0a5466 60%,#0d7380)}
+html.lite #gordita{background:radial-gradient(circle at 85% 10%,rgba(155,210,60,.25),transparent 40%),#f2f9e6}
+html.lite #coral{background:radial-gradient(circle at 90% 15%,rgba(236,122,110,.25),transparent 45%),#1b2440}
+html.lite .about{background:radial-gradient(circle at 0 0,rgba(124,58,237,.3),transparent 50%),var(--ch)}
+html.lite .hero{background:radial-gradient(ellipse 90% 50% at 50% 20%,rgba(124,58,237,.35),transparent 70%),#111114}
 </style>
 </head>
 <body>
@@ -939,7 +950,7 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),5000);
 function count(el){const t=+el.dataset.count,s=performance.now();const f=n=>{const p=Math.min((n-s)/1400,1),v=Math.round(t*(1-Math.pow(1-p,3)));el.textContent='$'+v.toLocaleString('es-MX');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 window._dx=0;
-{const po=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)),{rootMargin:'100px'});document.querySelectorAll('section,.awards').forEach(x=>po.observe(x))}
+
 document.querySelectorAll('.grid figure,.cards a,.row,.btn,.stats>div,.use li,.parts>div').forEach(e=>e.classList.add('tap'));
 {const lg=document.querySelector('.nav .logo');let lt;if(lg){lg.addEventListener('touchstart',()=>{lt=setTimeout(()=>{window.__paint&&window.__paint(true)},800)},{passive:true});['touchend','touchmove'].forEach(ev=>lg.addEventListener(ev,()=>clearTimeout(lt),{passive:true}))}}
 {const h=document.querySelector('.hi h1');if(h){let busy=false;h.style.cursor='pointer';
@@ -973,10 +984,10 @@ document.querySelectorAll('.grid figure,.cards a,.row,.btn,.stats>div,.use li,.p
  console.log('%cLY','font:900 60px Impact;color:#7c3aed','\nHola, curioso 👋 Escribe "ly" en la página. — Yael');
 }
 {const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[...e.target.children].forEach((c,i)=>setTimeout(()=>c.classList.add('stg-in'),i*120));so.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -12% 0px'});document.querySelectorAll('.story,.facts,.parts,.r3,.flow,.l3,.sk2,.aw ol,.tl').forEach(g=>so.observe(g));setTimeout(()=>document.querySelectorAll('.story>div,.facts>div,.parts>div,.r3>div,.flow>div,.l3>p,.sk2>div,.aw li,.tl li').forEach(c=>c.classList.add('stg-in')),6000)}
-{const cv=document.getElementById('net');if(cv&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const c=cv.getContext('2d');let W,H,run=false,mx=-999,my=-999;const N=[];const rs=()=>{W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight};rs();new ResizeObserver(rs).observe(cv.parentElement);for(let i=0;i<55;i++)N.push({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006});cv.parentElement.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+{const cv=document.getElementById('net');if(cv&&!document.documentElement.classList.contains('lite')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const c=cv.getContext('2d');let W,H,run=false,mx=-999,my=-999;const N=[];const rs=()=>{W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight};rs();new ResizeObserver(rs).observe(cv.parentElement);for(let i=0;i<55;i++)N.push({x:Math.random(),y:Math.random(),vx:(Math.random()-.5)*.0006,vy:(Math.random()-.5)*.0006});cv.parentElement.addEventListener('mousemove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
  const f=()=>{if(!run)return;c.clearRect(0,0,W,H);N.forEach(n=>{n.x+=n.vx;n.y+=n.vy;if(n.x<0||n.x>1)n.vx*=-1;if(n.y<0||n.y>1)n.vy*=-1});for(let i=0;i<N.length;i++){const a=N[i],ax=a.x*W,ay=a.y*H;for(let j=i+1;j<N.length;j++){const b=N[j],d=Math.hypot(ax-b.x*W,ay-b.y*H);if(d<150){c.strokeStyle='rgba(124,58,237,'+(.22*(1-d/150))+')';c.beginPath();c.moveTo(ax,ay);c.lineTo(b.x*W,b.y*H);c.stroke()}}const dm=Math.hypot(ax-mx,ay-my);c.fillStyle=dm<120?'#7c3aed':'rgba(124,58,237,.35)';c.beginPath();c.arc(ax,ay,dm<120?4:2.5,0,6.28);c.fill();if(dm<120){c.strokeStyle='rgba(124,58,237,.4)';c.beginPath();c.moveTo(ax,ay);c.lineTo(mx,my);c.stroke()}}requestAnimationFrame(f)};
  new IntersectionObserver(es=>{const w=run;run=es[0].isIntersecting;if(run&&!w)f()}).observe(cv)}}
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!document.documentElement.classList.contains('lite')){
  document.querySelectorAll('.res h2, .about h2, .idx h2, .lesson h3, .hh, .brand h3, .origin h3').forEach(h=>{const sp=h.querySelectorAll(':scope > span.es,:scope > span.en');if(sp.length)sp.forEach(wrapWords);else wrapWords(h);h.classList.add('split');sio.observe(h)});
  document.querySelectorAll('.heroimg,.wideimg,.poster').forEach(el=>{el.classList.add('tilt');el.addEventListener('mousemove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(900px) rotateY('+(x*7)+'deg) rotateX('+(-y*7)+'deg)'});el.addEventListener('mouseleave',()=>el.style.transform='')});
  document.querySelectorAll('.btn,.cards a').forEach(b=>{b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.translate=((e.clientX-r.left-r.width/2)*.12)+'px '+((e.clientY-r.top-r.height/2)*.22)+'px'});b.addEventListener('mouseleave',()=>b.style.translate='')});
@@ -989,7 +1000,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 }
 {const v=document.getElementById('v3d'),host=location.hostname,ok=host&&!/claude\.(ai|site)|claudeusercontent|anthropic/.test(host);const load=src=>{if(!ok){v.querySelector('a').href=src;return}v.textContent='';const f=document.createElement('iframe');f.src=src;f.title='Modelo 3D Helios Tower';f.allow='fullscreen';v.appendChild(f)};
  document.querySelectorAll('.tabs3d button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tabs3d button').forEach(x=>x.setAttribute('aria-selected',x===b));load(b.dataset.src)}));
- if(ok){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){load('https://a360.co/3XTwak6');o.disconnect()}},{rootMargin:'300px'}).observe(v)}}
+ if(ok&&!document.documentElement.classList.contains('lite')){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){load('https://a360.co/3XTwak6');o.disconnect()}},{rootMargin:'300px'}).observe(v)}else if(ok){const a=v.querySelector('a');a.addEventListener('click',e=>{e.preventDefault();load(a.href)})}}
 {const lb=document.createElement('div');lb.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:200;display:none;place-items:center;cursor:zoom-out;padding:3vw';const li=document.createElement('img');li.style.cssText='max-width:100%;max-height:100%;border-radius:10px;background:#fff';lb.appendChild(li);document.body.appendChild(lb);lb.onclick=()=>lb.style.display='none';document.querySelectorAll('.sk img,.steps img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;lb.style.display='grid'}))}
 document.querySelectorAll('#hb span').forEach(sp=>{const t=sp.textContent;sp.textContent='';[...t].forEach((c,i)=>{const e=document.createElement('span');e.textContent=c===' '?'\u00a0':c;e.style.cssText='display:inline-block;transition:transform .4s cubic-bezier(.3,1.6,.5,1)';e.addEventListener('mouseenter',()=>{e.style.transform='translateY(-14px) rotate('+(Math.random()*16-8)+'deg)';setTimeout(()=>e.style.transform='',400)});sp.appendChild(e)})});
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
